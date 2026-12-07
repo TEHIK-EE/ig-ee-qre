@@ -49,6 +49,8 @@ publisher:
 pages:
   index.md:
     title: Sissejuhatus
+  api.md:
+    title: QRE FHIR API
   download.md:
     title: Allalaadimised
 
@@ -81,6 +83,7 @@ pages:
 # ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
 menu:
   Esileht: index.html
+  QRE FHIR API: api.html
   Artefaktid: artifacts.html
   Muu:
     Allalaadimised: download.html

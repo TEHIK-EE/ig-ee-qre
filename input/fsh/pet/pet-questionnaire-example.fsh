@@ -5,14 +5,14 @@ Usage: #example
 // * meta.versionId = "2.0.0"
 * name = "AHD"
 * title = "Patsiendi elulõpu tahteavaldus"
-* version = "1.0.0"
+* version = "1.1.0"
 * subjectType = #Patient
 * id = "Questionnaire-AHD-Example"
 * url = "https://fhir.ee/qre/Questionnaire-AHD"
 * status = #active
-* date = "2023-12-12"
-* approvalDate = "2024-01-01"
-* effectivePeriod.start = "2024-03-16"
+* date = "2026-12-07"
+* approvalDate = "2026-12-07"
+* effectivePeriod.start = "2026-12-07"
 * language = #et
 
 // Võib-olla vajab eraldi dokumenditüüpi PETi jaoks ("Elulõpu tahteavaldus" vm)
@@ -77,6 +77,7 @@ Usage: #example
 * item[=].item[=].item[=].required = true
 * item[=].item[=].item[=].repeats = false 
 * item[=].item[=].item[=].readOnly = false
+* item[=].item[=].item[=].maxLength = 1000
 * item[=].item[=].item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/minLength"
 * item[=].item[=].item[=].extension[=].valueInteger = 4
 
@@ -90,6 +91,7 @@ Usage: #example
 * item[=].item[=].item[=].required = false
 * item[=].item[=].item[=].repeats = false
 * item[=].item[=].item[=].readOnly = false
+* item[=].item[=].item[=].maxLength = 1000
 
 // Vana versioon:
 // * item[=].item[+].type = #text
@@ -190,6 +192,7 @@ Usage: #example
 * item[=].item[=].item[=].item[=].required = false
 * item[=].item[=].item[=].item[=].repeats = false
 * item[=].item[=].item[=].item[=].readOnly = false
+* item[=].item[=].item[=].item[=].maxLength = 1000
 
 // Vana versioon:
 // * item[=].item[+].type = #text
@@ -240,6 +243,7 @@ Usage: #example
 * item[=].item[=].required = false
 * item[=].item[=].repeats = false 
 * item[=].item[=].readOnly = false
+* item[=].item[=].maxLength = 1000
 
 
 // Palliatiivravi
@@ -275,6 +279,7 @@ Usage: #example
 * item[=].item[=].required = true
 * item[=].item[=].repeats = false
 * item[=].item[=].readOnly = false
+* item[=].item[=].maxLength = 1000
 * item[=].item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/minLength"
 * item[=].item[=].extension[=].valueInteger = 4
 
@@ -315,6 +320,7 @@ Usage: #example
 * item[=].item[=].item[=].required = true
 * item[=].item[=].item[=].repeats = false
 * item[=].item[=].item[=].readOnly = false
+* item[=].item[=].item[=].maxLength = 1000
 * item[=].item[=].item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/minLength"
 * item[=].item[=].item[=].extension[=].valueInteger = 4
 
@@ -328,6 +334,7 @@ Usage: #example
 * item[=].item[=].required = false
 * item[=].item[=].repeats = false
 * item[=].item[=].readOnly = false
+* item[=].item[=].maxLength = 1000
 
 * item[=].item[+].type = #text
 * item[=].item[=].linkId = "other-preferences.religious-preferences"
@@ -338,6 +345,7 @@ Usage: #example
 * item[=].item[=].required = false
 * item[=].item[=].repeats = false
 * item[=].item[=].readOnly = false
+* item[=].item[=].maxLength = 1000
 
 * item[=].item[+].type = #coding
 * item[=].item[=].linkId = "other-preferences.actions-after-death"
@@ -363,6 +371,7 @@ Usage: #example
 * item[=].item[=].item[=].required = true
 * item[=].item[=].item[=].repeats = false
 * item[=].item[=].item[=].readOnly = false
+* item[=].item[=].item[=].maxLength = 1000
 * item[=].item[=].item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/minLength"
 * item[=].item[=].item[=].extension[=].valueInteger = 4
 
@@ -374,6 +383,7 @@ Usage: #example
 * item[=].item[=].code.code = #other-wishes
 * item[=].item[=].required = false
 * item[=].item[=].readOnly = false
+* item[=].item[=].maxLength = 1000
 
 * item[+].type = #group
 * item[=].linkId = "confirmation"
