@@ -81,28 +81,16 @@ Usage: #example
 * item[=].item[=].item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/minLength"
 * item[=].item[=].item[=].extension[=].valueInteger = 4
 
-// MUUDETUD: "Soovin veel lisada" nüüd seisundi küsimuse sees, valikute järel
-* item[=].item[=].item[+].type = #text
-* item[=].item[=].item[=].linkId = "pet-indication-first.other"
-* item[=].item[=].item[=].text = "Soovin veel lisada"
-* item[=].item[=].item[=].code.system = $PETQ
-* item[=].item[=].item[=].code.display = "Soovin veel lisada"
-* item[=].item[=].item[=].code.code = #wish-to-add
-* item[=].item[=].item[=].required = false
-* item[=].item[=].item[=].repeats = false
-* item[=].item[=].item[=].readOnly = false
-* item[=].item[=].item[=].maxLength = 1000
-
-// Vana versioon:
-// * item[=].item[+].type = #text
-// * item[=].item[=].linkId = "pet-indication-first.other"
-// * item[=].item[=].text = "Soovin veel lisada"
-// * item[=].item[=].code.system = $PETQ
-// * item[=].item[=].code.display = "Soovin veel lisada"
-// * item[=].item[=].code.code = #wish-to-add
-// * item[=].item[=].required = false
-// * item[=].item[=].repeats = false 
-// * item[=].item[=].readOnly = false
+* item[=].item[+].type = #text
+* item[=].item[=].linkId = "pet-indication-first.other"
+* item[=].item[=].text = "Soovin veel lisada"
+* item[=].item[=].code.system = $PETQ
+* item[=].item[=].code.display = "Soovin veel lisada"
+* item[=].item[=].code.code = #wish-to-add
+* item[=].item[=].required = false
+* item[=].item[=].repeats = false 
+* item[=].item[=].readOnly = false
+* item[=].item[=].maxLength = 1000
 
 
 * item[=].item[+].type = #coding
@@ -182,28 +170,16 @@ Usage: #example
 * item[=].item[=].item[=].readOnly = false
 * item[=].item[=].item[=].answerValueSet = $UT
 
-// MUUDETUD: "Soovin veel lisada" nüüd sekkumiste nimekirja sees
-* item[=].item[=].item[=].item[0].type = #text
-* item[=].item[=].item[=].item[=].linkId = "pet-indication-second.other"
-* item[=].item[=].item[=].item[=].text = "Soovin veel lisada"
-* item[=].item[=].item[=].item[=].code.system = $PETQ
-* item[=].item[=].item[=].item[=].code.display = "Soovin veel lisada"
-* item[=].item[=].item[=].item[=].code.code = #wish-to-add
-* item[=].item[=].item[=].item[=].required = false
-* item[=].item[=].item[=].item[=].repeats = false
-* item[=].item[=].item[=].item[=].readOnly = false
-* item[=].item[=].item[=].item[=].maxLength = 1000
-
-// Vana versioon:
-// * item[=].item[+].type = #text
-// * item[=].item[=].linkId = "pet-indication-second.other"
-// * item[=].item[=].text = "Soovin veel lisada"
-// * item[=].item[=].code.system = $PETQ
-// * item[=].item[=].code.display = "Soovin veel lisada"
-// * item[=].item[=].code.code = #wish-to-add
-// * item[=].item[=].required = false
-// * item[=].item[=].repeats = false 
-// * item[=].item[=].readOnly = false
+* item[=].item[+].type = #text
+* item[=].item[=].linkId = "pet-indication-second.other"
+* item[=].item[=].text = "Soovin veel lisada"
+* item[=].item[=].code.system = $PETQ
+* item[=].item[=].code.display = "Soovin veel lisada"
+* item[=].item[=].code.code = #wish-to-add
+* item[=].item[=].required = false
+* item[=].item[=].repeats = false 
+* item[=].item[=].readOnly = false
+* item[=].item[=].maxLength = 1000
 
 // Kolmas valik
 
