@@ -92,6 +92,18 @@ Usage: #example
 * item[=].item[=].readOnly = false
 * item[=].item[=].maxLength = 1000
 
+// Tulevane versioon (ei kuulu versiooni 1.1.0)
+// * item[=].item[=].item[+].type = #text
+// * item[=].item[=].item[=].linkId = "pet-indication-first.other"
+// * item[=].item[=].item[=].text = "Soovin veel lisada"
+// * item[=].item[=].item[=].code.system = $PETQ
+// * item[=].item[=].item[=].code.display = "Soovin veel lisada"
+// * item[=].item[=].item[=].code.code = #wish-to-add
+// * item[=].item[=].item[=].required = false
+// * item[=].item[=].item[=].repeats = false
+// * item[=].item[=].item[=].readOnly = false
+// * item[=].item[=].item[=].maxLength = 1000
+
 
 * item[=].item[+].type = #coding
 * item[=].item[=].linkId = "pet-indication-first.unacceptable-treatment"
@@ -180,6 +192,19 @@ Usage: #example
 * item[=].item[=].repeats = false 
 * item[=].item[=].readOnly = false
 * item[=].item[=].maxLength = 1000
+
+// Tulevane versioon (ei kuulu versiooni 1.1.0): "Soovin veel lisada" liigub küsimuse "pet-indication-second.unacceptable-treatment.list" alla.
+// Siis asendavad allolevad read ülalolevaid ja need tuleb tõsta vahetult selle küsimuse ridade järele.
+// * item[=].item[=].item[=].item[0].type = #text
+// * item[=].item[=].item[=].item[=].linkId = "pet-indication-second.other"
+// * item[=].item[=].item[=].item[=].text = "Soovin veel lisada"
+// * item[=].item[=].item[=].item[=].code.system = $PETQ
+// * item[=].item[=].item[=].item[=].code.display = "Soovin veel lisada"
+// * item[=].item[=].item[=].item[=].code.code = #wish-to-add
+// * item[=].item[=].item[=].item[=].required = false
+// * item[=].item[=].item[=].item[=].repeats = false
+// * item[=].item[=].item[=].item[=].readOnly = false
+// * item[=].item[=].item[=].item[=].maxLength = 1000
 
 // Kolmas valik
 
