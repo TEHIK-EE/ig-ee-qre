@@ -2,7 +2,7 @@ Profile: AHDQuestionnaire
 Parent: Questionnaire
 Id: ahd-questionnaire
 Description: "Patsiendi elulõpu tahteavaldus"
-// * ^version = "1.0.0"
+* ^version = "1.0.0"
 * ^status = #draft
 * ^date = "2024-01-01"
 * url 1..1

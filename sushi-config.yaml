@@ -49,8 +49,12 @@ publisher:
 pages:
   index.md:
     title: Sissejuhatus
+  api.md:
+    title: QRE FHIR API
   download.md:
     title: Allalaadimised
+  search.xml:
+    title: Otsing
 
 
 #   implementation.xml:
@@ -71,6 +75,10 @@ pages:
 #   excludettl: true
 #   validation: [allow-any-extensions, no-broken-links]
 #
+# Resources keep their own version (e.g. Questionnaire-AHD 1.1.0); by default the template overwrites it with the IG version.
+parameters:
+  apply-version: false
+#
 # ╭────────────────────────────────────────────menu.xml────────────────────────────────────────────╮
 # │ The menu property will be used to generate the input/menu.xml file. The menu is represented    │
 # │ as a simple structure where the YAML key is the menu item name and the value is the URL.       │
@@ -81,6 +89,7 @@ pages:
 # ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
 menu:
   Esileht: index.html
+  QRE FHIR API: api.html
   Artefaktid: artifacts.html
   Muu:
     Allalaadimised: download.html

@@ -4,6 +4,7 @@ Title: "Sagedus ajas"
 Description: "No actual CS in terminology server. Sageduse mõõtühikud UCUM notatsioonis"
 
 * ^url = $Sagedus
+* ^version = "1.0.0"
 * ^status = #draft
 * ^content = #fragment
 * ^experimental = false
@@ -33,5 +34,6 @@ Title: "Sagedus ajas loend"
 Description: "No actual VS in terminology server. Sageduse mõõtühikud UCUM notatsioonis"
 
 * ^url = $Sagedus-VS
+* ^version = "1.0.0"
 * ^experimental = false
 * include codes from system $Sagedus
