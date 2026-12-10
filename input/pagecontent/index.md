@@ -15,6 +15,12 @@ Täiendava informatsiooni FHIR Shorthand kohta saab leida [Confluence-is](https:
 
 {% include ip-statements.xhtml %}
 
+<!-- The "Show Usage" button needs a script the template does not load; show the usage list directly. -->
+<style>
+  div[id^="ipp_"] { display: none; }
+  div[id^="ipp2_"] { display: block !important; }
+</style>
+
 {% include cross-version-analysis.xhtml %}
 
 {% include dependency-table.xhtml %}
