@@ -1,0 +1,508 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Questionnaire xmlns="http://hl7.org/fhir">
+  <id value="Questionnaire-AHD-Example"/>
+  <meta>
+    <profile value="https://fhir.ee/qre/StructureDefinition/ahd-questionnaire"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="generated"/>
+  </text>
+  <url value="https://fhir.ee/qre/Questionnaire-AHD"/>
+  <version value="1.1.0"/>
+  <name value="AHD"/>
+  <title value="Patsiendi elulõpu tahteavaldus"/>
+  <status value="active"/>
+  <subjectType value="Patient"/>
+  <date value="2026-12-07"/>
+  <publisher value="TEHIK"/>
+  <contact>
+    <name value="TEHIK"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://tehik.ee"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="abi@tehik.ee"/>
+    </telecom>
+  </contact>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="EST"/>
+      <display value="Estonia"/>
+    </coding>
+  </jurisdiction>
+  <approvalDate value="2026-12-07"/>
+  <effectivePeriod>
+    <start value="2026-12-07"/>
+  </effectivePeriod>
+  <code>
+    <system value="https://fhir.ee/CodeSystem/dokumendi-tyyp"/>
+    <code value="18"/>
+    <display value="tahteavaldused"/>
+  </code>
+  <item>
+    <linkId value="pet-indication"/>
+    <code>
+      <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+      <code value="pet-indication"/>
+      <display value="Soovin, et minu tahteavaldus rakenduks ühe järgmise valikuga"/>
+    </code>
+    <text value="Soovin, et minu tahteavaldus rakenduks ühe järgmise valikuga"/>
+    <type value="coding"/>
+    <required value="true"/>
+    <repeats value="false"/>
+    <readOnly value="false"/>
+    <answerValueSet value="https://fhir.ee/ValueSet/patsiendi-elulopu-tahteavalduse-rakendumine"/>
+  </item>
+  <item>
+    <linkId value="pet-indication-first"/>
+    <code>
+      <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+      <code value="pet-indication-first-choice"/>
+      <display value="Elu säilitavast ravist keeldumine, kui selle tulemus on mulle vastuvõetamatu"/>
+    </code>
+    <text value="Elu säilitavast ravist keeldumine, kui selle tulemus on mulle vastuvõetamatu"/>
+    <type value="group"/>
+    <enableWhen>
+      <question value="pet-indication"/>
+      <operator value="="/>
+      <answerCoding>
+        <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+        <code value="pet-indication-first-choice"/>
+      </answerCoding>
+    </enableWhen>
+    <required value="true"/>
+    <repeats value="false"/>
+    <item>
+      <linkId value="pet-indication-first.unacceptable-condition"/>
+      <code>
+        <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+        <code value="life-quality-is-unacceptable"/>
+        <display value="Minu seisund muutub mulle vastuvõetamatuks, kui"/>
+      </code>
+      <text value="Minu seisund muutub mulle vastuvõetamatuks, kui"/>
+      <type value="coding"/>
+      <required value="true"/>
+      <repeats value="true"/>
+      <readOnly value="false"/>
+      <answerValueSet value="https://fhir.ee/ValueSet/vastuvoetamatud-seisundid"/>
+      <item>
+        <extension url="http://hl7.org/fhir/StructureDefinition/minLength">
+          <valueInteger value="4"/>
+        </extension>
+        <linkId value="pet-indication-first.unacceptable-condition.other"/>
+        <code>
+          <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+          <code value="other"/>
+          <display value="Muu"/>
+        </code>
+        <text value="Muu"/>
+        <type value="text"/>
+        <enableWhen>
+          <question value="pet-indication-first.unacceptable-condition"/>
+          <operator value="="/>
+          <answerCoding>
+            <system value="https://fhir.ee/CodeSystem/vastuvoetamatud-seisundid"/>
+            <code value="34"/>
+          </answerCoding>
+        </enableWhen>
+        <required value="true"/>
+        <repeats value="false"/>
+        <readOnly value="false"/>
+        <maxLength value="1000"/>
+      </item>
+    </item>
+    <item>
+      <linkId value="pet-indication-first.other"/>
+      <code>
+        <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+        <code value="wish-to-add"/>
+        <display value="Soovin veel lisada"/>
+      </code>
+      <text value="Soovin veel lisada"/>
+      <type value="text"/>
+      <required value="false"/>
+      <repeats value="false"/>
+      <readOnly value="false"/>
+      <maxLength value="1000"/>
+    </item>
+    <item>
+      <linkId value="pet-indication-first.unacceptable-treatment"/>
+      <code>
+        <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+        <code value="pet-indication-first-choice-condition"/>
+        <display value="Kui mulle vastuvõetava seisundi saavutamine minu elu säilitamisega ei ole võimalik, siis"/>
+      </code>
+      <text value="Kui mulle vastuvõetava seisundi saavutamine minu elu säilitamisega ei ole võimalik, siis"/>
+      <type value="coding"/>
+      <required value="true"/>
+      <repeats value="false"/>
+      <readOnly value="false"/>
+      <answerValueSet value="https://fhir.ee/ValueSet/elu-sailitavast-sekkumisest-keeldumise-ulatus"/>
+      <item>
+        <linkId value="pet-indication-first.unacceptable-treatment.list"/>
+        <code>
+          <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+          <code value="these-life-sustaining-treatments"/>
+          <display value="Ei soovi ma järgmisi elu säilitavaid sekkumisi"/>
+        </code>
+        <text value="Ei soovi ma järgmisi elu säilitavaid sekkumisi"/>
+        <type value="coding"/>
+        <enableWhen>
+          <question value="pet-indication-first.unacceptable-treatment"/>
+          <operator value="="/>
+          <answerCoding>
+            <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+            <code value="these-life-sustaining-treatments"/>
+          </answerCoding>
+        </enableWhen>
+        <required value="true"/>
+        <repeats value="true"/>
+        <readOnly value="false"/>
+        <answerValueSet value="https://fhir.ee/ValueSet/elusailitavad-sekkumised"/>
+      </item>
+    </item>
+  </item>
+  <item>
+    <linkId value="pet-indication-second"/>
+    <code>
+      <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+      <code value="pet-indication-second-choice"/>
+      <display value="Elu säilitavast ravist keeldumine sõltumata ravitulemusest"/>
+    </code>
+    <text value="Elu säilitavast ravist keeldumine sõltumata ravitulemusest"/>
+    <type value="group"/>
+    <enableWhen>
+      <question value="pet-indication"/>
+      <operator value="="/>
+      <answerCoding>
+        <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+        <code value="pet-indication-second-choice"/>
+      </answerCoding>
+    </enableWhen>
+    <required value="true"/>
+    <repeats value="false"/>
+    <item>
+      <linkId value="pet-indication-second.unacceptable-treatment"/>
+      <code>
+        <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+        <code value="pet-indication-second-choice-condition"/>
+        <display value="Kui minu terviseseisund halveneb nii, et ellu jäämine ilma elu säilitava ravita ei ole võimalik, siis"/>
+      </code>
+      <text value="Kui minu terviseseisund halveneb nii, et ellu jäämine ilma elu säilitava ravita ei ole võimalik, siis"/>
+      <type value="coding"/>
+      <required value="true"/>
+      <repeats value="false"/>
+      <readOnly value="false"/>
+      <answerValueSet value="https://fhir.ee/ValueSet/elu-sailitavast-sekkumisest-keeldumise-ulatus"/>
+      <item>
+        <linkId value="pet-indication-second.unacceptable-treatment.list"/>
+        <code>
+          <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+          <code value="these-life-sustaining-treatments"/>
+          <display value="Ei soovi ma järgmisi elu säilitavaid sekkumisi"/>
+        </code>
+        <text value="Ei soovi ma järgmisi elu säilitavaid sekkumisi"/>
+        <type value="coding"/>
+        <enableWhen>
+          <question value="pet-indication-second.unacceptable-treatment"/>
+          <operator value="="/>
+          <answerCoding>
+            <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+            <code value="these-life-sustaining-treatments"/>
+          </answerCoding>
+        </enableWhen>
+        <required value="true"/>
+        <repeats value="true"/>
+        <readOnly value="false"/>
+        <answerValueSet value="https://fhir.ee/ValueSet/elusailitavad-sekkumised"/>
+      </item>
+    </item>
+    <item>
+      <linkId value="pet-indication-second.other"/>
+      <code>
+        <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+        <code value="wish-to-add"/>
+        <display value="Soovin veel lisada"/>
+      </code>
+      <text value="Soovin veel lisada"/>
+      <type value="text"/>
+      <required value="false"/>
+      <repeats value="false"/>
+      <readOnly value="false"/>
+      <maxLength value="1000"/>
+    </item>
+  </item>
+  <item>
+    <linkId value="pet-indication-third"/>
+    <code>
+      <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+      <code value="pet-indication-third-choice"/>
+      <display value="Kõigist ravisekkumistest keeldumine"/>
+    </code>
+    <text value="Kõigist ravisekkumistest keeldumine"/>
+    <type value="group"/>
+    <enableWhen>
+      <question value="pet-indication"/>
+      <operator value="="/>
+      <answerCoding>
+        <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+        <code value="pet-indication-third-choice"/>
+      </answerCoding>
+    </enableWhen>
+    <required value="true"/>
+    <repeats value="false"/>
+    <item>
+      <linkId value="pet-indication-third.unacceptable-treatment"/>
+      <code>
+        <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+        <code value="pet-indication-third-choice-condition"/>
+        <display value="Kui ma olen haigestunud, siis"/>
+      </code>
+      <text value="Kui ma olen haigestunud, siis"/>
+      <type value="coding"/>
+      <required value="true"/>
+      <repeats value="false"/>
+      <readOnly value="false"/>
+      <answerValueSet value="https://fhir.ee/ValueSet/koigist-ravisekkumistest-keeldumise-ulatus"/>
+    </item>
+    <item>
+      <linkId value="pet-indication-third.other"/>
+      <code>
+        <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+        <code value="wish-to-add"/>
+        <display value="Soovin veel lisada"/>
+      </code>
+      <text value="Soovin veel lisada"/>
+      <type value="text"/>
+      <required value="false"/>
+      <repeats value="false"/>
+      <readOnly value="false"/>
+      <maxLength value="1000"/>
+    </item>
+  </item>
+  <item>
+    <linkId value="palliative-treatment"/>
+    <code>
+      <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+      <code value="accept-palliative-care"/>
+      <display value="Soovin palliatiivravi"/>
+    </code>
+    <text value="Soovin palliatiivravi"/>
+    <type value="coding"/>
+    <enableWhen>
+      <question value="pet-indication"/>
+      <operator value="exists"/>
+      <answerBoolean value="true"/>
+    </enableWhen>
+    <required value="true"/>
+    <repeats value="false"/>
+    <readOnly value="false"/>
+    <answerValueSet value="https://fhir.ee/ValueSet/palliatiivravi-ulatus"/>
+    <item>
+      <extension url="http://hl7.org/fhir/StructureDefinition/minLength">
+        <valueInteger value="4"/>
+      </extension>
+      <linkId value="palliative-treatment.treatments"/>
+      <code>
+        <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+        <code value="refuse-specified-treatments"/>
+        <display value="Ei soovi selliseid sekkumisi"/>
+      </code>
+      <text value="Ei soovi selliseid sekkumisi"/>
+      <type value="text"/>
+      <enableWhen>
+        <question value="palliative-treatment"/>
+        <operator value="="/>
+        <answerCoding>
+          <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+          <code value="refuse-specified-treatments"/>
+        </answerCoding>
+      </enableWhen>
+      <enableBehavior value="any"/>
+      <required value="true"/>
+      <repeats value="false"/>
+      <readOnly value="false"/>
+      <maxLength value="1000"/>
+    </item>
+  </item>
+  <item>
+    <linkId value="other-preferences"/>
+    <code>
+      <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+      <code value="other-preferences"/>
+      <display value="Muud elulõpu juhised ja eelistused, mis ei ole tervishoiutöötajatele kohustuslikud"/>
+    </code>
+    <text value="Muud elulõpu juhised ja eelistused, mis ei ole tervishoiutöötajatele kohustuslikud"/>
+    <type value="group"/>
+    <required value="false"/>
+    <repeats value="false"/>
+    <item>
+      <linkId value="other-preferences.preferred-death-location"/>
+      <code>
+        <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+        <code value="death-location-wish"/>
+        <display value="Minu eelistatud suremispaik on"/>
+      </code>
+      <text value="Minu eelistatud suremispaik on"/>
+      <type value="coding"/>
+      <required value="false"/>
+      <repeats value="false"/>
+      <readOnly value="false"/>
+      <answerValueSet value="https://fhir.ee/ValueSet/eelistatud-suremispaik"/>
+      <item>
+        <extension url="http://hl7.org/fhir/StructureDefinition/minLength">
+          <valueInteger value="4"/>
+        </extension>
+        <linkId value="other-preferences.preferred-death-location.other"/>
+        <code>
+          <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+          <code value="specify"/>
+          <display value="Täpsustus"/>
+        </code>
+        <text value="Täpsustus"/>
+        <type value="text"/>
+        <enableWhen>
+          <question value="other-preferences.preferred-death-location"/>
+          <operator value="="/>
+          <answerCoding>
+            <system value="https://fhir.ee/CodeSystem/suremispaik"/>
+            <code value="99"/>
+          </answerCoding>
+        </enableWhen>
+        <enableBehavior value="any"/>
+        <required value="true"/>
+        <repeats value="false"/>
+        <readOnly value="false"/>
+        <maxLength value="1000"/>
+      </item>
+    </item>
+    <item>
+      <linkId value="other-preferences.people-by-side-death"/>
+      <code>
+        <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+        <code value="people-beside-death-bed"/>
+        <display value="Ma soovin, et minu suremise juures viibivad järgmised inimesed"/>
+      </code>
+      <text value="Ma soovin, et minu suremise juures viibivad järgmised inimesed"/>
+      <type value="text"/>
+      <required value="false"/>
+      <repeats value="false"/>
+      <readOnly value="false"/>
+      <maxLength value="1000"/>
+    </item>
+    <item>
+      <linkId value="other-preferences.religious-preferences"/>
+      <code>
+        <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+        <code value="religious-preferences"/>
+        <display value="Minu religioossed või muud spirituaalsed eelistused"/>
+      </code>
+      <text value="Minu religioossed või muud spirituaalsed eelistused"/>
+      <type value="text"/>
+      <required value="false"/>
+      <repeats value="false"/>
+      <readOnly value="false"/>
+      <maxLength value="1000"/>
+    </item>
+    <item>
+      <linkId value="other-preferences.actions-after-death"/>
+      <code>
+        <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+        <code value="burial-wish"/>
+        <display value="Minu matmisviisi eelistus on"/>
+      </code>
+      <text value="Minu matmisviisi eelistus on"/>
+      <type value="coding"/>
+      <required value="false"/>
+      <readOnly value="false"/>
+      <answerValueSet value="https://fhir.ee/ValueSet/eelistatud-matmisviis"/>
+      <item>
+        <extension url="http://hl7.org/fhir/StructureDefinition/minLength">
+          <valueInteger value="4"/>
+        </extension>
+        <linkId value="other-preferences.actions-after-death.other"/>
+        <code>
+          <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+          <code value="specify"/>
+          <display value="Täpsustus"/>
+        </code>
+        <text value="Täpsustus"/>
+        <type value="text"/>
+        <enableWhen>
+          <question value="other-preferences.actions-after-death"/>
+          <operator value="="/>
+          <answerCoding>
+            <system value="https://fhir.ee/CodeSystem/eelistatud-matmisviis"/>
+            <code value="33"/>
+          </answerCoding>
+        </enableWhen>
+        <required value="true"/>
+        <repeats value="false"/>
+        <readOnly value="false"/>
+        <maxLength value="1000"/>
+      </item>
+    </item>
+    <item>
+      <linkId value="other-preferences.other-wishes"/>
+      <code>
+        <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+        <code value="other-wishes"/>
+        <display value="Muud olulised soovid"/>
+      </code>
+      <text value="Muud olulised soovid"/>
+      <type value="text"/>
+      <required value="false"/>
+      <readOnly value="false"/>
+      <maxLength value="1000"/>
+    </item>
+  </item>
+  <item>
+    <linkId value="confirmation"/>
+    <code>
+      <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+      <code value="confirmation"/>
+      <display value="Kinnitan, et"/>
+    </code>
+    <text value="Kinnitan, et"/>
+    <type value="group"/>
+    <required value="true"/>
+    <item>
+      <linkId value="confirmation.volition"/>
+      <code>
+        <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+        <code value="confirmation-volition"/>
+        <display value="Olen koostanud tahteavalduse vastavalt oma tahtele ja ilma välise surveta"/>
+      </code>
+      <text value="Olen koostanud tahteavalduse vastavalt oma tahtele ja ilma välise surveta"/>
+      <type value="boolean"/>
+      <required value="true"/>
+    </item>
+    <item>
+      <linkId value="confirmation.understand-content"/>
+      <code>
+        <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+        <code value="confirmation-understand-content"/>
+        <display value="Mõistan selles tehtud otsuste sisu ja tähendust"/>
+      </code>
+      <text value="Mõistan selles tehtud otsuste sisu ja tähendust"/>
+      <type value="boolean"/>
+      <required value="true"/>
+    </item>
+    <item>
+      <linkId value="confirmation.modification"/>
+      <code>
+        <system value="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"/>
+        <code value="confirmation-modification"/>
+        <display value="Olen teadlik tahteavalduse muutmise ja tühistamise võimalusest"/>
+      </code>
+      <text value="Olen teadlik tahteavalduse muutmise ja tühistamise võimalusest"/>
+      <type value="boolean"/>
+      <required value="true"/>
+    </item>
+  </item>
+</Questionnaire>

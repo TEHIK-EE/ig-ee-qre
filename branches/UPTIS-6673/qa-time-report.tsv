@@ -1,0 +1,18 @@
+Source File	Size	loadResources	load	generateSnapshots	load-configure	scan	loadDepInfo	loadInfo	checkR4R4B	generateNarratives	validate	loadLists	checkConformanceResources	checkConformanceResources2	checkConformanceResources3	generateLogicalMaps	validateExpressions	scanForUsageStats	checkURLsUnique	processProvenanceDetails	translate	generate1	generate2	responsesForQuestionnaire	generateLogicals	makeDependencies	generateExampleZip	generateValidationPack	scanProfilesForR5	scanExamplesForR5
+/fsh-generated/resources/ImplementationGuide-ee.fhir.qre.json	4706	-	0	0	0	0	0	0	5	67	0	0	0	0	0	0	0	0	0	0	0	42	48	0	0	0	0	1	0	0
+fsh-generated/resources/CodeSystem-sagedus-ajas.json	1094	4	0	0	1	0	0	0	1	8	0	0	0	0	0	0	0	0	0	0	0	9	81	0	0	0	0	0	0	0
+fsh-generated/resources/Questionnaire-Questionnaire-AHD-Example.json	20674	3	0	0	0	0	0	0	3	6422	0	0	0	0	0	0	0	1	0	0	0	31	1683	0	0	0	0	3	0	0
+fsh-generated/resources/Questionnaire-Questionnaire-health-declaration-cda.json	136466	16	0	0	0	0	0	0	19	27941	0	0	0	0	0	0	0	1	0	0	0	234	4044	0	0	0	0	18	0	2
+fsh-generated/resources/Questionnaire-Questionnaire-health-declaration-with-text.json	269949	28	0	0	0	0	0	0	21	8754	0	0	0	0	0	0	0	1	0	0	0	359	2189	0	0	0	0	33	0	1
+fsh-generated/resources/Questionnaire-Questionnaire-health-declaration.json	225980	24	0	0	0	0	0	0	16	12085	0	0	0	0	0	0	0	1	0	0	0	293	822	0	0	1	0	27	0	1
+fsh-generated/resources/StructureDefinition-ahd-questionnaire.json	5932	9	0	70	0	0	0	0	0	463	0	0	1	0	0	0	0	0	0	0	0	95	1498	0	0	0	0	10	0	1
+fsh-generated/resources/StructureDefinition-ee-health-declaration-questionnaire.json	5659	8	0	54	0	0	0	0	0	49	0	0	0	0	0	0	0	1	0	0	0	73	586	0	0	0	0	11	0	1
+fsh-generated/resources/ValueSet-sagedus-ajas.json	449	1	0	0	0	0	0	0	0	41	0	0	0	0	0	0	0	0	0	0	0	6	76	0	0	0	0	1	0	0
+/fsh-generated/includes/fsh-link-references.md	609	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+/fsh-generated/includes/menu.xml	1362	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/pagecontent/search.xml	323	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	31	0	0	0	0	0	0	0
+/input/pagecontent/download.md	176	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+/input/pagecontent/api.md	6323	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0
+/input/pagecontent/index.md	1028	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+/temp/pages/_includes/artifacts.xml	216	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	0	0	0	0	0	0	0	0
+/temp/pages/_includes/fragment-artifacts-table.html	4240	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	1	0	0	0	0	0	0	0

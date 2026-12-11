@@ -1,0 +1,857 @@
+
+
+
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>Patsiendi elulõpu tahteavaldus - XML Representation - Küsimustike teenus v1.0.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<!-- Placeholder for child template CSS declarations -->
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body>
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"5.6"}
+    h3,h4,h5,h6{--heading-prefix:"5.6"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">Küsimustike teenus</span>
+            <br/>
+            <span style="display:inline-block;">1.0.0 - trial-use
+
+
+
+  <img alt="Estonia flag" src="../assets/images/est.svg" height="16" title="Estonia"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R5/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Esileht</a>
+  </li>
+  <li>
+    <a href="api.html">QRE FHIR API</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artefaktid</a>
+  </li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Muu
+      <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li>
+        <a href="download.html">Allalaadimised</a>
+      </li>
+    </ul>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Artifacts Summary</b></a></li><li><b>Patsiendi elulõpu tahteavaldus</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<!-- layouts\layout-instance-format -->
+<div style="counter-reset: section 7" class="col-12">
+<!--ReleaseHeader--><p id="publish-box">Küsimustike teenus - Local Development build (v1.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://fhir.ee/qre/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+
+
+
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li>
+    <a href="Questionnaire-Questionnaire-AHD-Example.html">Narrative Content</a>
+  </li>
+
+
+
+  
+    <li class="active">
+      <a href="#">XML</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="Questionnaire-Questionnaire-AHD-Example.json.html">JSON</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="Questionnaire-Questionnaire-AHD-Example.ttl.html">TTL</a>
+    </li>
+  
+
+
+
+</ul>
+
+
+<a name="root"> </a>
+
+
+
+<h2 id="root">: Patsiendi elulõpu tahteavaldus</h2>
+
+  <table class="colsi" data-fhir="generated">
+    <tr>
+
+      <td colspan="2">
+        
+          Active
+          
+
+            as of 
+2026-12-07
+
+          
+        
+      </td>
+
+    </tr>
+  </table>
+
+
+<p><a href="Questionnaire-Questionnaire-AHD-Example.xml" no-download="true">Raw xml</a> | <a href="Questionnaire-Questionnaire-AHD-Example.xml" download>Download</a></p>
+
+  <!-- insert intro if present -->
+  
+
+
+
+  <pre class="xml" data-fhir="generated" style="white-space: pre; text-wrap: nowrap; width: auto;"><code class="language-xml" style="white-space: pre; text-wrap: nowrap;">
+&lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire">Questionnaire</a> xmlns=&quot;http://hl7.org/fhir&quot;&gt;
+  &lt;<a href="http://hl7.org/fhir/R5/resource.html#XResource.id">id</a> <a href="http://hl7.org/fhir/R5/datatypes.html#id">value</a>=&quot;Questionnaire-AHD-Example&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R5/resource.html#XResource.meta">meta</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/resource.html#Meta#XMeta.profile">profile</a>
+             <a href="http://hl7.org/fhir/R5/datatypes.html#canonical">value</a>=&quot;https://fhir.ee/qre/StructureDefinition/ahd-questionnaire&quot;/&gt;
+  &lt;/<a href="http://hl7.org/fhir/R5/resource.html#XResource.meta">meta</a>&gt;
+  &lt;<a href="http://hl7.org/fhir/R5/resource.html#XResource.language">language</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;en&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R5/domainresource.html#XDomainResource.text">text</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/narrative.html#Narrative#XNarrative.status">status</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
+  &lt;/<a href="http://hl7.org/fhir/R5/domainresource.html#XDomainResource.text">text</a>&gt;
+  &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.url">url</a> <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/qre/Questionnaire-AHD&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.version">version</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;1.1.0&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.name">name</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;AHD&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.title">title</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Patsiendi elulõpu tahteavaldus&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.status">status</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;active&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.subjectType">subjectType</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;Patient&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.date">date</a> <a href="http://hl7.org/fhir/R5/datatypes.html#dateTime">value</a>=&quot;2026-12-07&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.publisher">publisher</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;TEHIK&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.contact">contact</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/metadatatypes.html#ContactDetail#XContactDetail.name">name</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;TEHIK&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/metadatatypes.html#ContactDetail#XContactDetail.telecom">telecom</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#ContactPoint#XContactPoint.system">system</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;url&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#ContactPoint#XContactPoint.value">value</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;https://tehik.ee&quot;/&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/metadatatypes.html#ContactDetail#XContactDetail.telecom">telecom</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/metadatatypes.html#ContactDetail#XContactDetail.telecom">telecom</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#ContactPoint#XContactPoint.system">system</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;email&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#ContactPoint#XContactPoint.value">value</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;abi@tehik.ee&quot;/&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/metadatatypes.html#ContactDetail#XContactDetail.telecom">telecom</a>&gt;
+  &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.contact">contact</a>&gt;
+  &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.jurisdiction">jurisdiction</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#CodeableConcept#XCodeableConcept.coding">coding</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a> <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;urn:iso:std:iso:3166&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;EST&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Estonia&quot;/&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/datatypes.html#CodeableConcept#XCodeableConcept.coding">coding</a>&gt;
+  &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.jurisdiction">jurisdiction</a>&gt;
+  &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.approvalDate">approvalDate</a> <a href="http://hl7.org/fhir/R5/datatypes.html#date">value</a>=&quot;2026-12-07&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.effectivePeriod">effectivePeriod</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Period#XPeriod.start">start</a> <a href="http://hl7.org/fhir/R5/datatypes.html#dateTime">value</a>=&quot;2026-12-07&quot;/&gt;
+  &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.effectivePeriod">effectivePeriod</a>&gt;
+  &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.code">code</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a> <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/dokumendi-tyyp&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;18&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;tahteavaldused&quot;/&gt;
+  &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.code">code</a>&gt;
+  &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item">item</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;pet-indication&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+              <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;pet-indication&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a>
+               <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Soovin, et minu tahteavaldus rakenduks ühe järgmise valikuga&quot;/&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a>
+          <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Soovin, et minu tahteavaldus rakenduks ühe järgmise valikuga&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;coding&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;true&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.repeats">repeats</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.readOnly">readOnly</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.answerValueSet">answerValueSet</a>
+                    <a href="http://hl7.org/fhir/R5/datatypes.html#canonical">value</a>=&quot;https://fhir.ee/ValueSet/patsiendi-elulopu-tahteavalduse-rakendumine&quot;/&gt;
+  &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item">item</a>&gt;
+  &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item">item</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;pet-indication-first&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+              <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;pet-indication-first-choice&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a>
+               <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Elu säilitavast ravist keeldumine, kui selle tulemus on mulle vastuvõetamatu&quot;/&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a>
+          <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Elu säilitavast ravist keeldumine, kui selle tulemus on mulle vastuvõetamatu&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;group&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen">enableWhen</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.question">question</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;pet-indication&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.operator">operator</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;=&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.answer_x_">answerCoding</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;pet-indication-first-choice&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.answer_x_">answerCoding</a>&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen">enableWhen</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;true&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.repeats">repeats</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;pet-indication-first.unacceptable-condition&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;life-quality-is-unacceptable&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Minu seisund muutub mulle vastuvõetamatuks, kui&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Minu seisund muutub mulle vastuvõetamatuks, kui&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;coding&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;true&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.repeats">repeats</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;true&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.readOnly">readOnly</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.answerValueSet">answerValueSet</a>
+                      <a href="http://hl7.org/fhir/R5/datatypes.html#canonical">value</a>=&quot;https://fhir.ee/ValueSet/vastuvoetamatud-seisundid&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/types.html#Element#XElement.extension">extension</a> <a href="http://hl7.org/fhir/R5/datatypes.html#uri">url</a>=&quot;http://hl7.org/fhir/StructureDefinition/minLength&quot;&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/extensibility.html#Extension#XExtension.value_x_">valueInteger</a> <a href="http://hl7.org/fhir/R5/datatypes.html#integer">value</a>=&quot;4&quot;/&gt;
+        &lt;/<a href="http://hl7.org/fhir/R5/types.html#Element#XElement.extension">extension</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;pet-indication-first.unacceptable-condition.other&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                  <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;other&quot;/&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Muu&quot;/&gt;
+        &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Muu&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;text&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen">enableWhen</a>&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.question">question</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;pet-indication-first.unacceptable-condition&quot;/&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.operator">operator</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;=&quot;/&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.answer_x_">answerCoding</a>&gt;
+            &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                    <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/vastuvoetamatud-seisundid&quot;/&gt;
+            &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;34&quot;/&gt;
+          &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.answer_x_">answerCoding</a>&gt;
+        &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen">enableWhen</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;true&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.repeats">repeats</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.readOnly">readOnly</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.maxLength">maxLength</a> <a href="http://hl7.org/fhir/R5/datatypes.html#integer">value</a>=&quot;1000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;pet-indication-first.other&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;wish-to-add&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Soovin veel lisada&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Soovin veel lisada&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;text&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.repeats">repeats</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.readOnly">readOnly</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.maxLength">maxLength</a> <a href="http://hl7.org/fhir/R5/datatypes.html#integer">value</a>=&quot;1000&quot;/&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;pet-indication-first.unacceptable-treatment&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;pet-indication-first-choice-condition&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a>
+                 <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Kui mulle vastuvõetava seisundi saavutamine minu elu säilitamisega ei ole võimalik, siis&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a>
+            <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Kui mulle vastuvõetava seisundi saavutamine minu elu säilitamisega ei ole võimalik, siis&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;coding&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;true&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.repeats">repeats</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.readOnly">readOnly</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.answerValueSet">answerValueSet</a>
+                      <a href="http://hl7.org/fhir/R5/datatypes.html#canonical">value</a>=&quot;https://fhir.ee/ValueSet/elu-sailitavast-sekkumisest-keeldumise-ulatus&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;pet-indication-first.unacceptable-treatment.list&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                  <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;these-life-sustaining-treatments&quot;/&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Ei soovi ma järgmisi elu säilitavaid sekkumisi&quot;/&gt;
+        &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Ei soovi ma järgmisi elu säilitavaid sekkumisi&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;coding&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen">enableWhen</a>&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.question">question</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;pet-indication-first.unacceptable-treatment&quot;/&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.operator">operator</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;=&quot;/&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.answer_x_">answerCoding</a>&gt;
+            &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                    <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+            &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;these-life-sustaining-treatments&quot;/&gt;
+          &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.answer_x_">answerCoding</a>&gt;
+        &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen">enableWhen</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;true&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.repeats">repeats</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;true&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.readOnly">readOnly</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.answerValueSet">answerValueSet</a>
+                        <a href="http://hl7.org/fhir/R5/datatypes.html#canonical">value</a>=&quot;https://fhir.ee/ValueSet/elusailitavad-sekkumised&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+  &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item">item</a>&gt;
+  &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item">item</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;pet-indication-second&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+              <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;pet-indication-second-choice&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a>
+               <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Elu säilitavast ravist keeldumine sõltumata ravitulemusest&quot;/&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Elu säilitavast ravist keeldumine sõltumata ravitulemusest&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;group&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen">enableWhen</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.question">question</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;pet-indication&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.operator">operator</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;=&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.answer_x_">answerCoding</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;pet-indication-second-choice&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.answer_x_">answerCoding</a>&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen">enableWhen</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;true&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.repeats">repeats</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;pet-indication-second.unacceptable-treatment&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;pet-indication-second-choice-condition&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a>
+                 <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Kui minu terviseseisund halveneb nii, et ellu jäämine ilma elu säilitava ravita ei ole võimalik, siis&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a>
+            <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Kui minu terviseseisund halveneb nii, et ellu jäämine ilma elu säilitava ravita ei ole võimalik, siis&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;coding&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;true&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.repeats">repeats</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.readOnly">readOnly</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.answerValueSet">answerValueSet</a>
+                      <a href="http://hl7.org/fhir/R5/datatypes.html#canonical">value</a>=&quot;https://fhir.ee/ValueSet/elu-sailitavast-sekkumisest-keeldumise-ulatus&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;pet-indication-second.unacceptable-treatment.list&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                  <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;these-life-sustaining-treatments&quot;/&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Ei soovi ma järgmisi elu säilitavaid sekkumisi&quot;/&gt;
+        &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Ei soovi ma järgmisi elu säilitavaid sekkumisi&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;coding&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen">enableWhen</a>&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.question">question</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;pet-indication-second.unacceptable-treatment&quot;/&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.operator">operator</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;=&quot;/&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.answer_x_">answerCoding</a>&gt;
+            &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                    <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+            &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;these-life-sustaining-treatments&quot;/&gt;
+          &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.answer_x_">answerCoding</a>&gt;
+        &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen">enableWhen</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;true&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.repeats">repeats</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;true&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.readOnly">readOnly</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.answerValueSet">answerValueSet</a>
+                        <a href="http://hl7.org/fhir/R5/datatypes.html#canonical">value</a>=&quot;https://fhir.ee/ValueSet/elusailitavad-sekkumised&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;pet-indication-second.other&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;wish-to-add&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Soovin veel lisada&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Soovin veel lisada&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;text&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.repeats">repeats</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.readOnly">readOnly</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.maxLength">maxLength</a> <a href="http://hl7.org/fhir/R5/datatypes.html#integer">value</a>=&quot;1000&quot;/&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+  &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item">item</a>&gt;
+  &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item">item</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;pet-indication-third&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+              <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;pet-indication-third-choice&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Kõigist ravisekkumistest keeldumine&quot;/&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Kõigist ravisekkumistest keeldumine&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;group&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen">enableWhen</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.question">question</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;pet-indication&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.operator">operator</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;=&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.answer_x_">answerCoding</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;pet-indication-third-choice&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.answer_x_">answerCoding</a>&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen">enableWhen</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;true&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.repeats">repeats</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;pet-indication-third.unacceptable-treatment&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;pet-indication-third-choice-condition&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Kui ma olen haigestunud, siis&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Kui ma olen haigestunud, siis&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;coding&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;true&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.repeats">repeats</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.readOnly">readOnly</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.answerValueSet">answerValueSet</a>
+                      <a href="http://hl7.org/fhir/R5/datatypes.html#canonical">value</a>=&quot;https://fhir.ee/ValueSet/koigist-ravisekkumistest-keeldumise-ulatus&quot;/&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;pet-indication-third.other&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;wish-to-add&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Soovin veel lisada&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Soovin veel lisada&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;text&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.repeats">repeats</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.readOnly">readOnly</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.maxLength">maxLength</a> <a href="http://hl7.org/fhir/R5/datatypes.html#integer">value</a>=&quot;1000&quot;/&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+  &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item">item</a>&gt;
+  &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item">item</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;palliative-treatment&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+              <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;accept-palliative-care&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Soovin palliatiivravi&quot;/&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Soovin palliatiivravi&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;coding&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen">enableWhen</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.question">question</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;pet-indication&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.operator">operator</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;exists&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.answer_x_">answerBoolean</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;true&quot;/&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen">enableWhen</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;true&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.repeats">repeats</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.readOnly">readOnly</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.answerValueSet">answerValueSet</a> <a href="http://hl7.org/fhir/R5/datatypes.html#canonical">value</a>=&quot;https://fhir.ee/ValueSet/palliatiivravi-ulatus&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/types.html#Element#XElement.extension">extension</a> <a href="http://hl7.org/fhir/R5/datatypes.html#uri">url</a>=&quot;http://hl7.org/fhir/StructureDefinition/minLength&quot;&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/extensibility.html#Extension#XExtension.value_x_">valueInteger</a> <a href="http://hl7.org/fhir/R5/datatypes.html#integer">value</a>=&quot;4&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R5/types.html#Element#XElement.extension">extension</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;palliative-treatment.treatments&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;refuse-specified-treatments&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Ei soovi selliseid sekkumisi&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Ei soovi selliseid sekkumisi&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;text&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen">enableWhen</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.question">question</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;palliative-treatment&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.operator">operator</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;=&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.answer_x_">answerCoding</a>&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                  <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;refuse-specified-treatments&quot;/&gt;
+        &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.answer_x_">answerCoding</a>&gt;
+      &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen">enableWhen</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableBehavior">enableBehavior</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;any&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;true&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.repeats">repeats</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.readOnly">readOnly</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.maxLength">maxLength</a> <a href="http://hl7.org/fhir/R5/datatypes.html#integer">value</a>=&quot;1000&quot;/&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+  &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item">item</a>&gt;
+  &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item">item</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;other-preferences&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+              <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;other-preferences&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a>
+               <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Muud elulõpu juhised ja eelistused, mis ei ole tervishoiutöötajatele kohustuslikud&quot;/&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a>
+          <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Muud elulõpu juhised ja eelistused, mis ei ole tervishoiutöötajatele kohustuslikud&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;group&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.repeats">repeats</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;other-preferences.preferred-death-location&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;death-location-wish&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Minu eelistatud suremispaik on&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Minu eelistatud suremispaik on&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;coding&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.repeats">repeats</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.readOnly">readOnly</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.answerValueSet">answerValueSet</a>
+                      <a href="http://hl7.org/fhir/R5/datatypes.html#canonical">value</a>=&quot;https://fhir.ee/ValueSet/eelistatud-suremispaik&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/types.html#Element#XElement.extension">extension</a> <a href="http://hl7.org/fhir/R5/datatypes.html#uri">url</a>=&quot;http://hl7.org/fhir/StructureDefinition/minLength&quot;&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/extensibility.html#Extension#XExtension.value_x_">valueInteger</a> <a href="http://hl7.org/fhir/R5/datatypes.html#integer">value</a>=&quot;4&quot;/&gt;
+        &lt;/<a href="http://hl7.org/fhir/R5/types.html#Element#XElement.extension">extension</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;other-preferences.preferred-death-location.other&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                  <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;specify&quot;/&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Täpsustus&quot;/&gt;
+        &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Täpsustus&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;text&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen">enableWhen</a>&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.question">question</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;other-preferences.preferred-death-location&quot;/&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.operator">operator</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;=&quot;/&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.answer_x_">answerCoding</a>&gt;
+            &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a> <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/suremispaik&quot;/&gt;
+            &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;99&quot;/&gt;
+          &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.answer_x_">answerCoding</a>&gt;
+        &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen">enableWhen</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableBehavior">enableBehavior</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;any&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;true&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.repeats">repeats</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.readOnly">readOnly</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.maxLength">maxLength</a> <a href="http://hl7.org/fhir/R5/datatypes.html#integer">value</a>=&quot;1000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;other-preferences.people-by-side-death&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;people-beside-death-bed&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a>
+                 <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Ma soovin, et minu suremise juures viibivad järgmised inimesed&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a>
+            <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Ma soovin, et minu suremise juures viibivad järgmised inimesed&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;text&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.repeats">repeats</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.readOnly">readOnly</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.maxLength">maxLength</a> <a href="http://hl7.org/fhir/R5/datatypes.html#integer">value</a>=&quot;1000&quot;/&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;other-preferences.religious-preferences&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;religious-preferences&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Minu religioossed või muud spirituaalsed eelistused&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Minu religioossed või muud spirituaalsed eelistused&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;text&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.repeats">repeats</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.readOnly">readOnly</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.maxLength">maxLength</a> <a href="http://hl7.org/fhir/R5/datatypes.html#integer">value</a>=&quot;1000&quot;/&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;other-preferences.actions-after-death&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;burial-wish&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Minu matmisviisi eelistus on&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Minu matmisviisi eelistus on&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;coding&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.readOnly">readOnly</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.answerValueSet">answerValueSet</a> <a href="http://hl7.org/fhir/R5/datatypes.html#canonical">value</a>=&quot;https://fhir.ee/ValueSet/eelistatud-matmisviis&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/types.html#Element#XElement.extension">extension</a> <a href="http://hl7.org/fhir/R5/datatypes.html#uri">url</a>=&quot;http://hl7.org/fhir/StructureDefinition/minLength&quot;&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/extensibility.html#Extension#XExtension.value_x_">valueInteger</a> <a href="http://hl7.org/fhir/R5/datatypes.html#integer">value</a>=&quot;4&quot;/&gt;
+        &lt;/<a href="http://hl7.org/fhir/R5/types.html#Element#XElement.extension">extension</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;other-preferences.actions-after-death.other&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                  <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;specify&quot;/&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Täpsustus&quot;/&gt;
+        &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Täpsustus&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;text&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen">enableWhen</a>&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.question">question</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;other-preferences.actions-after-death&quot;/&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.operator">operator</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;=&quot;/&gt;
+          &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.answer_x_">answerCoding</a>&gt;
+            &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a> <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/eelistatud-matmisviis&quot;/&gt;
+            &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;33&quot;/&gt;
+          &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen.answer_x_">answerCoding</a>&gt;
+        &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.enableWhen">enableWhen</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;true&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.repeats">repeats</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.readOnly">readOnly</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.maxLength">maxLength</a> <a href="http://hl7.org/fhir/R5/datatypes.html#integer">value</a>=&quot;1000&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;other-preferences.other-wishes&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;other-wishes&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Muud olulised soovid&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Muud olulised soovid&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;text&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.readOnly">readOnly</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;false&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.maxLength">maxLength</a> <a href="http://hl7.org/fhir/R5/datatypes.html#integer">value</a>=&quot;1000&quot;/&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+  &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item">item</a>&gt;
+  &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item">item</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;confirmation&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+              <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;confirmation&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Kinnitan, et&quot;/&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Kinnitan, et&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;group&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;true&quot;/&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;confirmation.volition&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;confirmation-volition&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a>
+                 <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Olen koostanud tahteavalduse vastavalt oma tahtele ja ilma välise surveta&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a>
+            <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Olen koostanud tahteavalduse vastavalt oma tahtele ja ilma välise surveta&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;boolean&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;true&quot;/&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;confirmation.understand-content&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;confirmation-understand-content&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Mõistan selles tehtud otsuste sisu ja tähendust&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Mõistan selles tehtud otsuste sisu ja tähendust&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;boolean&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;true&quot;/&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+    &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.linkId">linkId</a> <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;confirmation.modification&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.system">system</a>
+                <a href="http://hl7.org/fhir/R5/datatypes.html#uri">value</a>=&quot;https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.code">code</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;confirmation-modification&quot;/&gt;
+        &lt;<a href="http://hl7.org/fhir/R5/datatypes.html#Coding#XCoding.display">display</a>
+                 <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Olen teadlik tahteavalduse muutmise ja tühistamise võimalusest&quot;/&gt;
+      &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.code">code</a>&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.text">text</a>
+            <a href="http://hl7.org/fhir/R5/datatypes.html#string">value</a>=&quot;Olen teadlik tahteavalduse muutmise ja tühistamise võimalusest&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.type">type</a> <a href="http://hl7.org/fhir/R5/datatypes.html#code">value</a>=&quot;boolean&quot;/&gt;
+      &lt;<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.required">required</a> <a href="http://hl7.org/fhir/R5/datatypes.html#boolean">value</a>=&quot;true&quot;/&gt;
+    &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item.item">item</a>&gt;
+  &lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire.item">item</a>&gt;
+&lt;/<a href="http://hl7.org/fhir/R5/questionnaire.html#XQuestionnaire">Questionnaire</a>&gt;</code></pre>
+
+
+  <!-- insert notes if present -->
+  
+
+
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://tehik.ee">TEHIK</a>.  
+          Package ee.fhir.qre#1.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R5/">FHIR 5.0.0</a>.
+          Generated 
+  <span title="2026-12-11 11:06:00 +0000">
+    2026-12-11
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

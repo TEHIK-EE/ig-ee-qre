@@ -1,0 +1,657 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>Patsiendi elulõpu tahteavaldus - Küsimustike teenus v1.0.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<!-- Placeholder for child template CSS declarations -->
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body>
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"5.6"}
+    h3,h4,h5,h6{--heading-prefix:"5.6"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">Küsimustike teenus</span>
+            <br/>
+            <span style="display:inline-block;">1.0.0 - trial-use
+
+
+
+  <img alt="Estonia flag" src="../assets/images/est.svg" height="16" title="Estonia"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R5/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Esileht</a>
+  </li>
+  <li>
+    <a href="api.html">QRE FHIR API</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artefaktid</a>
+  </li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Muu
+      <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li>
+        <a href="download.html">Allalaadimised</a>
+      </li>
+    </ul>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Artifacts Summary</b></a></li><li><b>Patsiendi elulõpu tahteavaldus</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<!-- layouts\layout-valueset -->
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">Küsimustike teenus - Local Development build (v1.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://fhir.ee/qre/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  
+
+
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li class="active">
+    <a href="#">Narrative Content</a>
+  </li>
+
+
+
+  
+    <li>
+      <a href="Questionnaire-Questionnaire-AHD-Example.xml.html">XML</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="Questionnaire-Questionnaire-AHD-Example.json.html">JSON</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="Questionnaire-Questionnaire-AHD-Example.ttl.html">TTL</a>
+    </li>
+  
+
+
+
+</ul>
+
+  <a name="root"> </a>
+  <h2 id="root">Questionnaire: Patsiendi elulõpu tahteavaldus
+
+  </h2>
+  <table class="colsi" data-fhir="generated">
+
+    <tr>
+      <td colspan="4"><i>Official URL</i>: <span class="copy-text">https://fhir.ee/qre/Questionnaire-AHD<button title="Click to copy URL" class="btn-copy" data-clipboard-text="https://fhir.ee/qre/Questionnaire-AHD"/></span>
+      </td>
+      <td><i>Version</i>:
+      <span class="copy-text">1.1.0<button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="https://fhir.ee/qre/Questionnaire-AHD|1.1.0"/></span>
+      </td>
+      <td style="text-align: right;border-left-style: hidden" title="Enable this to see changes since the last official release">
+        <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">Highlight text changes?</label>
+  
+        <input style="margin:0" type="checkbox" id="showChanges" data-fhir-action="toggle-changes"/>
+  
+      </span>
+      </td>
+    </tr>
+
+    <tr>
+
+
+
+
+
+
+
+      <td colspan="5">
+        
+          Active
+          
+
+            as of 
+2026-12-07
+
+          
+        
+      </td>
+
+
+
+      <td><i>Computable Name</i>: <span style="font-family: monospace;">AHD</span></td>
+    </tr>
+
+
+
+
+  </table>
+
+
+  <!-- insert intro if present -->
+  
+
+
+
+  <div id="tabs">
+    <ul>
+      <li>
+        <a href="#tabs-tree">Tree view</a>
+      </li>
+      <li>
+        <a href="#tabs-sample">Sample Rendering</a>
+      </li>
+      <li>
+        <a href="#tabs-logic">Form Logic</a>
+      </li>
+    </ul>
+    <a name="tabs-tree"> </a>
+    <div id="tabs-tree">
+      <div id="tbl-tree">
+        <div id="tbl-tree-inner">
+          <div data-fhir="generated"><p class="res-header-id"></p><a name="Questionnaire-AHD-Example"> </a><a name="hcQuestionnaire-AHD-Example"> </a>
+<div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: et</p><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-ahd-questionnaire.html">AHDQuestionnaire</a></p></div>
+<table border="1" fhir="generated-heirarchy" cellpadding="0" cellspacing="0" id="qtree=Questionnaire-AHD-Example" class="xhtTableBorder1" data-fhir="generated-heirarchy"><tr fhir="generated-heirarchy" class="xhtRowBorder2" data-fhir="generated-heirarchy"><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/formats.html#table" title="The linkID for the item">LinkID</a></th><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/formats.html#table" title="Text for the item">Text</a></th><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/formats.html#table" title="Minimum and Maximum # of times the item can appear in the instance">Cardinality</a></th><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/formats.html#table" title="The type of the item">Type</a></th><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/formats.html#table" title="Other attributes of the item">Flags</a></th><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/formats.html#table" title="Additional information about the item">Description &amp; Constraints</a><span style="float: right"><a href="https://hl7.org/fhir/R5/formats.html#table" title="Legend for this format"><img src="https://hl7.org/fhir/R5/help16.png" alt="doco" style="background-color: inherit" data-fhir-table-init="true"/></a></span></th></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-a" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_q_root.gif" alt="" style="background-color: white; background-color: inherit" title="QuestionnaireRoot" class="hierarchy"/> AHD</td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Questionnaire</td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">https://fhir.ee/qre/Questionnaire-AHD#1.1.0</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-aa" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" id="item.pet-indication" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / </span>pet-indication</td>
+<td style="" class="hierarchy xhtCellBorder1">Soovin, et minu tahteavaldus rakenduks ühe järgmise valikuga</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/patsiendi-elulopu-tahteavalduse-rakendumine">Patsiendi elulõpu tahteavalduse rakendumine</a><br/>Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#pet-indication "Soovin, et minu tahteavaldus rakenduks ühe järgmise valikuga"</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-ab" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" id="item.pet-indication-first" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: white; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / </span>pet-indication-first</td>
+<td style="" class="hierarchy xhtCellBorder1">Elu säilitavast ravist keeldumine, kui selle tulemus on mulle vastuvõetamatu</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-group">group</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Enable When: <span><a href="#item.pet-indication">pet-indication</a> = Refusal of life-sustaining treatment if the outcome is unacceptable to me (patsiendi-elulopu-tahteavalduse-kysimustik#pet-indication-first-choice)</span><br/>Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#pet-indication-first-choice "Elu säilitavast ravist keeldumine, kui selle tulemus on mulle vastuvõetamatu"</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-aba" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck111.png)" id="item.pet-indication-first.unacceptable-condition" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / pet-indication-first / </span>pet-indication-first.unacceptable-condition</td>
+<td style="" class="hierarchy xhtCellBorder1">Minu seisund muutub mulle vastuvõetamatuks, kui</td>
+<td style="" class="hierarchy xhtCellBorder1">1..*</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/vastuvoetamatud-seisundid">Vastuvõetamatud seisundid</a><br/>Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#life-quality-is-unacceptable "Minu seisund muutub mulle vastuvõetamatuks, kui"</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-abaa" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1100.png)" id="item.pet-indication-first.unacceptable-condition.other" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: white; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / pet-indication-first / pet-indication-first.unacceptable-condition / </span>pet-indication-first.unacceptable-condition.other</td>
+<td style="" class="hierarchy xhtCellBorder1">Muu</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-text">text</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Max Length: 1000<br/>Enable When: <span><a href="#item.pet-indication-first.unacceptable-condition">pet-indication-first.unacceptable-condition</a> = Other (vastuvoetamatud-seisundid#34)</span><br/>Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#other "Muu"</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-abb" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.pet-indication-first.other" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / pet-indication-first / </span>pet-indication-first.other</td>
+<td style="" class="hierarchy xhtCellBorder1">Soovin veel lisada</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-text">text</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Max Length: 1000<br/>Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#wish-to-add "Soovin veel lisada"</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-abc" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck101.png)" id="item.pet-indication-first.unacceptable-treatment" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin_end-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / pet-indication-first / </span>pet-indication-first.unacceptable-treatment</td>
+<td style="" class="hierarchy xhtCellBorder1">Kui mulle vastuvõetava seisundi saavutamine minu elu säilitamisega ei ole võimalik, siis</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/elu-sailitavast-sekkumisest-keeldumise-ulatus">Elu säilitavast sekkumisest keeldumise ulatus</a><br/>Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#pet-indication-first-choice-condition "Kui mulle vastuvõetava seisundi saavutamine minu elu säilitamisega ei ole võimalik, siis"</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-abca" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1000.png)" id="item.pet-indication-first.unacceptable-treatment.list" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / pet-indication-first / pet-indication-first.unacceptable-treatment / </span>pet-indication-first.unacceptable-treatment.list</td>
+<td style="" class="hierarchy xhtCellBorder1">Ei soovi ma järgmisi elu säilitavaid sekkumisi</td>
+<td style="" class="hierarchy xhtCellBorder1">1..*</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Enable When: <span><a href="#item.pet-indication-first.unacceptable-treatment">pet-indication-first.unacceptable-treatment</a> = I do not wish to receive the following life-sustaining interventions (patsiendi-elulopu-tahteavalduse-kysimustik#these-life-sustaining-treatments)</span><br/>Value Set: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/elusailitavad-sekkumised">Elusäilitavad sekkumised</a><br/>Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#these-life-sustaining-treatments "Ei soovi ma järgmisi elu säilitavaid sekkumisi"</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-ac" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" id="item.pet-indication-second" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: white; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / </span>pet-indication-second</td>
+<td style="" class="hierarchy xhtCellBorder1">Elu säilitavast ravist keeldumine sõltumata ravitulemusest</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-group">group</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Enable When: <span><a href="#item.pet-indication">pet-indication</a> = Refusal of life-sustaining treatment regardless of the outcome of treatment (patsiendi-elulopu-tahteavalduse-kysimustik#pet-indication-second-choice)</span><br/>Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#pet-indication-second-choice "Elu säilitavast ravist keeldumine sõltumata ravitulemusest"</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-aca" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck111.png)" id="item.pet-indication-second.unacceptable-treatment" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / pet-indication-second / </span>pet-indication-second.unacceptable-treatment</td>
+<td style="" class="hierarchy xhtCellBorder1">Kui minu terviseseisund halveneb nii, et ellu jäämine ilma elu säilitava ravita ei ole võimalik, siis</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/elu-sailitavast-sekkumisest-keeldumise-ulatus">Elu säilitavast sekkumisest keeldumise ulatus</a><br/>Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#pet-indication-second-choice-condition "Kui minu terviseseisund halveneb nii, et ellu jäämine ilma elu säilitava ravita ei ole võimalik, siis"</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-acaa" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1100.png)" id="item.pet-indication-second.unacceptable-treatment.list" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / pet-indication-second / pet-indication-second.unacceptable-treatment / </span>pet-indication-second.unacceptable-treatment.list</td>
+<td style="" class="hierarchy xhtCellBorder1">Ei soovi ma järgmisi elu säilitavaid sekkumisi</td>
+<td style="" class="hierarchy xhtCellBorder1">1..*</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Enable When: <span><a href="#item.pet-indication-second.unacceptable-treatment">pet-indication-second.unacceptable-treatment</a> = I do not wish to receive the following life-sustaining interventions (patsiendi-elulopu-tahteavalduse-kysimustik#these-life-sustaining-treatments)</span><br/>Value Set: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/elusailitavad-sekkumised">Elusäilitavad sekkumised</a><br/>Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#these-life-sustaining-treatments "Ei soovi ma järgmisi elu säilitavaid sekkumisi"</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-acb" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck100.png)" id="item.pet-indication-second.other" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / pet-indication-second / </span>pet-indication-second.other</td>
+<td style="" class="hierarchy xhtCellBorder1">Soovin veel lisada</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-text">text</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Max Length: 1000<br/>Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#wish-to-add "Soovin veel lisada"</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-ad" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" id="item.pet-indication-third" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: white; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / </span>pet-indication-third</td>
+<td style="" class="hierarchy xhtCellBorder1">Kõigist ravisekkumistest keeldumine</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-group">group</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Enable When: <span><a href="#item.pet-indication">pet-indication</a> = Refusal of all medical interventions (patsiendi-elulopu-tahteavalduse-kysimustik#pet-indication-third-choice)</span><br/>Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#pet-indication-third-choice "Kõigist ravisekkumistest keeldumine"</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-ada" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.pet-indication-third.unacceptable-treatment" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / pet-indication-third / </span>pet-indication-third.unacceptable-treatment</td>
+<td style="" class="hierarchy xhtCellBorder1">Kui ma olen haigestunud, siis</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/koigist-ravisekkumistest-keeldumise-ulatus">Kõigist ravisekkumistest keeldumise ulatus</a><br/>Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#pet-indication-third-choice-condition "Kui ma olen haigestunud, siis"</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-adb" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck100.png)" id="item.pet-indication-third.other" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: white; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / pet-indication-third / </span>pet-indication-third.other</td>
+<td style="" class="hierarchy xhtCellBorder1">Soovin veel lisada</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-text">text</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Max Length: 1000<br/>Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#wish-to-add "Soovin veel lisada"</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-ae" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" id="item.palliative-treatment" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / </span>palliative-treatment</td>
+<td style="" class="hierarchy xhtCellBorder1">Soovin palliatiivravi</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Enable When: <span><a href="#item.pet-indication">pet-indication</a> exists true</span><br/>Value Set: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/palliatiivravi-ulatus">Palliatiivravi ulatus</a><br/>Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#accept-palliative-care "Soovin palliatiivravi"</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-aea" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck100.png)" id="item.palliative-treatment.treatments" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: white; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / palliative-treatment / </span>palliative-treatment.treatments</td>
+<td style="" class="hierarchy xhtCellBorder1">Ei soovi selliseid sekkumisi</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-text">text</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Max Length: 1000<br/>Enable When: <span><a href="#item.palliative-treatment">palliative-treatment</a> = I do not wish to receive such interventions (patsiendi-elulopu-tahteavalduse-kysimustik#refuse-specified-treatments)</span><br/>Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#refuse-specified-treatments "Ei soovi selliseid sekkumisi"</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-af" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" id="item.other-preferences" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / </span>other-preferences</td>
+<td style="" class="hierarchy xhtCellBorder1">Muud elulõpu juhised ja eelistused, mis ei ole tervishoiutöötajatele kohustuslikud</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-group">group</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#other-preferences "Muud elulõpu juhised ja eelistused, mis ei ole tervishoiutöötajatele kohustuslikud"</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-afa" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck111.png)" id="item.other-preferences.preferred-death-location" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / other-preferences / </span>other-preferences.preferred-death-location</td>
+<td style="" class="hierarchy xhtCellBorder1">Minu eelistatud suremispaik on</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/eelistatud-suremispaik">Eelistatud suremispaik</a><br/>Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#death-location-wish "Minu eelistatud suremispaik on"</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-afaa" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1100.png)" id="item.other-preferences.preferred-death-location.other" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / other-preferences / other-preferences.preferred-death-location / </span>other-preferences.preferred-death-location.other</td>
+<td style="" class="hierarchy xhtCellBorder1">Täpsustus</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-text">text</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Max Length: 1000<br/>Enable When: <span><a href="#item.other-preferences.preferred-death-location">other-preferences.preferred-death-location</a> = Other (suremispaik#99)</span><br/>Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#specify "Täpsustus"</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-afb" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.other-preferences.people-by-side-death" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: white; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / other-preferences / </span>other-preferences.people-by-side-death</td>
+<td style="" class="hierarchy xhtCellBorder1">Ma soovin, et minu suremise juures viibivad järgmised inimesed</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-text">text</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Max Length: 1000<br/>Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#people-beside-death-bed "Ma soovin, et minu suremise juures viibivad järgmised inimesed"</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-afc" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" id="item.other-preferences.religious-preferences" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / other-preferences / </span>other-preferences.religious-preferences</td>
+<td style="" class="hierarchy xhtCellBorder1">Minu religioossed või muud spirituaalsed eelistused</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-text">text</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Max Length: 1000<br/>Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#religious-preferences "Minu religioossed või muud spirituaalsed eelistused"</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-afd" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck111.png)" id="item.other-preferences.actions-after-death" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / other-preferences / </span>other-preferences.actions-after-death</td>
+<td style="" class="hierarchy xhtCellBorder1">Minu matmisviisi eelistus on</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-coding">coding</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/eelistatud-matmisviis">Eelistatud matmisviis</a><br/>Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#burial-wish "Minu matmisviisi eelistus on"</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-afda" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1100.png)" id="item.other-preferences.actions-after-death.other" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / other-preferences / other-preferences.actions-after-death / </span>other-preferences.actions-after-death.other</td>
+<td style="" class="hierarchy xhtCellBorder1">Täpsustus</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-text">text</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Max Length: 1000<br/>Enable When: <span><a href="#item.other-preferences.actions-after-death">other-preferences.actions-after-death</a> = Other (eelistatud-matmisviis#33)</span><br/>Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#specify "Täpsustus"</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-afe" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck100.png)" id="item.other-preferences.other-wishes" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: white; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / other-preferences / </span>other-preferences.other-wishes</td>
+<td style="" class="hierarchy xhtCellBorder1">Muud olulised soovid</td>
+<td style="" class="hierarchy xhtCellBorder1">0..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-text">text</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Max Length: 1000<br/>Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#other-wishes "Muud olulised soovid"</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-ag" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck01.png)" id="item.confirmation" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin_end-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="group" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / </span>confirmation</td>
+<td style="" class="hierarchy xhtCellBorder1">Kinnitan, et</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-group">group</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#confirmation "Kinnitan, et"</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-aga" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" id="item.confirmation.volition" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / confirmation / </span>confirmation.volition</td>
+<td style="" class="hierarchy xhtCellBorder1">Olen koostanud tahteavalduse vastavalt oma tahtele ja ilma välise surveta</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-boolean">boolean</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#confirmation-volition "Olen koostanud tahteavalduse vastavalt oma tahtele ja ilma välise surveta"</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-agb" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck010.png)" id="item.confirmation.understand-content" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / confirmation / </span>confirmation.understand-content</td>
+<td style="" class="hierarchy xhtCellBorder1">Mõistan selles tehtud otsuste sisu ja tähendust</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-boolean">boolean</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#confirmation-understand-content "Mõistan selles tehtud otsuste sisu ja tähendust"</td></tr>
+<tr fhir="generated-heirarchy" id="qt-Questionnaire-AHD-Example-agc" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck000.png)" id="item.confirmation.modification" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">AHD / confirmation / </span>confirmation.modification</td>
+<td style="" class="hierarchy xhtCellBorder1">Olen teadlik tahteavalduse muutmise ja tühistamise võimalusest</td>
+<td style="" class="hierarchy xhtCellBorder1">1..1</td>
+<td style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-boolean">boolean</a></td>
+<td style="" class="hierarchy xhtCellBorder1"></td>
+<td style="" class="hierarchy xhtCellBorder1">Question Code: <span title="https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik">patsiendi-elulopu-tahteavalduse-kysimustik</span>#confirmation-modification "Olen teadlik tahteavalduse muutmise ja tühistamise võimalusest"</td></tr>
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="6" class="hierarchy"><br/><a href="https://hl7.org/fhir/R5/formats.html#table" title="Legend for this format"><img src="https://hl7.org/fhir/R5/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr></table></div>
+        </div>
+      </div>
+    </div>
+    <a name="tabs-sample"> </a>
+    <div id="tabs-sample">
+      <div id="tbl-sample">
+        <div id="tbl-sample-inner">
+          <div data-fhir="generated"><p class="res-header-id"></p>
+<div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: et</p><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-ahd-questionnaire.html">AHDQuestionnaire</a></p></div>
+<div><div style="width: 900px; border-top: 1px #eeeeee solid"><div style="display: inline-block; width: 500px"><p><span title="linkId: pet-indication">Soovin, et minu tahteavaldus rakenduks ühe järgmise valikuga</span><span style="color: red" title="Mandatory">*</span><select size="1" name="pet-indication" aria-label="Soovin, et minu tahteavaldus rakenduks ühe järgmise valikuga"><option value="pet-indication-second-choice" selected="false">Refusal of life-sustaining treatment regardless of the outcome of treatment</option><option value="pet-indication-third-choice" selected="false">Refusal of all medical interventions</option><option value="pet-indication-first-choice" selected="false">Refusal of life-sustaining treatment if the outcome is unacceptable to me</option></select></p></div><div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: pet-indication</li><li style="font-size: 10px">Answers: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/patsiendi-elulopu-tahteavalduse-rakendumine">Patsiendi elulõpu tahteavalduse rakendumine</a></li></ul></div></div>
+<div style="width: 900px; border-top: 1px #eeeeee solid"><div style="display: inline-block; width: 500px"><p><b><span title="linkId: pet-indication-first">Elu säilitavast ravist keeldumine, kui selle tulemus on mulle vastuvõetamatu</span><span style="color: red" title="Mandatory">*</span></b></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: pet-indication-first</li><li style="font-size: 10px">Enable When: todo</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: pet-indication-first.unacceptable-condition">Minu seisund muutub mulle vastuvõetamatuks, kui</span><span style="color: red" title="Mandatory">*</span><select size="1" name="pet-indication-first.unacceptable-condition" aria-label="Minu seisund muutub mulle vastuvõetamatuks, kui"><option value="12" selected="false">I remain in a permanent state of unconsciousness, or a coma</option><option value="65" selected="false">I am completely dependent on other people for my daily activities (e.g. eating, drinking, personal care, getting dressed, etc.)</option><option value="18" selected="false">My mental capacity deteriorates irreversibly, so that I am unable to understand my condition, make decisions or communicate with others</option><option value="34" selected="false">Other</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: pet-indication-first.unacceptable-condition</li><li style="font-size: 10px">Answers: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/vastuvoetamatud-seisundid">Vastuvõetamatud seisundid</a></li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p><span title="linkId: pet-indication-first.unacceptable-condition.other">Muu</span><span style="color: red" title="Mandatory">*</span></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: pet-indication-first.unacceptable-condition.other</li><li style="font-size: 10px">Max Length:: 1000</li><li style="font-size: 10px">Enable When: todo</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: pet-indication-first.other">Soovin veel lisada</span></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: pet-indication-first.other</li><li style="font-size: 10px">Max Length:: 1000</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: pet-indication-first.unacceptable-treatment">Kui mulle vastuvõetava seisundi saavutamine minu elu säilitamisega ei ole võimalik, siis</span><span style="color: red" title="Mandatory">*</span><select size="1" name="pet-indication-first.unacceptable-treatment" aria-label="Kui mulle vastuvõetava seisundi saavutamine minu elu säilitamisega ei ole võimalik, siis"><option value="these-life-sustaining-treatments" selected="false">I do not wish to receive the following life-sustaining interventions</option><option value="no-life-sustaining-treatments" selected="false">I do not wish to receive any life-sustaining intervention</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: pet-indication-first.unacceptable-treatment</li><li style="font-size: 10px">Answers: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/elu-sailitavast-sekkumisest-keeldumise-ulatus">Elu säilitavast sekkumisest keeldumise ulatus</a></li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p><span title="linkId: pet-indication-first.unacceptable-treatment.list">Ei soovi ma järgmisi elu säilitavaid sekkumisi</span><span style="color: red" title="Mandatory">*</span><select size="1" name="pet-indication-first.unacceptable-treatment.list" aria-label="Ei soovi ma järgmisi elu säilitavaid sekkumisi"><option value="20" selected="false">Resuscitation following clinical death</option><option value="13" selected="false">Use of a ventilator</option><option value="85" selected="false">Admission to the intensive care unit</option><option value="23" selected="false">Surgical treatment</option><option value="15" selected="false">Artificial feeding and fluid replacement</option><option value="45" selected="false">Renal replacement therapy (dialysis)</option><option value="67" selected="false">Administration of medicines</option><option value="90" selected="false">Tests and analyses</option><option value="19" selected="false">Blood transfusion</option><option value="39" selected="false">Administration of blood components</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: pet-indication-first.unacceptable-treatment.list</li><li style="font-size: 10px">Enable When: todo</li><li style="font-size: 10px">Answers: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/elusailitavad-sekkumised">Elusäilitavad sekkumised</a></li></ul></div></div>
+<div style="width: 900px; border-top: 1px #eeeeee solid"><div style="display: inline-block; width: 500px"><p><b><span title="linkId: pet-indication-second">Elu säilitavast ravist keeldumine sõltumata ravitulemusest</span><span style="color: red" title="Mandatory">*</span></b></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: pet-indication-second</li><li style="font-size: 10px">Enable When: todo</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: pet-indication-second.unacceptable-treatment">Kui minu terviseseisund halveneb nii, et ellu jäämine ilma elu säilitava ravita ei ole võimalik, siis</span><span style="color: red" title="Mandatory">*</span><select size="1" name="pet-indication-second.unacceptable-treatment" aria-label="Kui minu terviseseisund halveneb nii, et ellu jäämine ilma elu säilitava ravita ei ole võimalik, siis"><option value="these-life-sustaining-treatments" selected="false">I do not wish to receive the following life-sustaining interventions</option><option value="no-life-sustaining-treatments" selected="false">I do not wish to receive any life-sustaining intervention</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: pet-indication-second.unacceptable-treatment</li><li style="font-size: 10px">Answers: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/elu-sailitavast-sekkumisest-keeldumise-ulatus">Elu säilitavast sekkumisest keeldumise ulatus</a></li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p><span title="linkId: pet-indication-second.unacceptable-treatment.list">Ei soovi ma järgmisi elu säilitavaid sekkumisi</span><span style="color: red" title="Mandatory">*</span><select size="1" name="pet-indication-second.unacceptable-treatment.list" aria-label="Ei soovi ma järgmisi elu säilitavaid sekkumisi"><option value="20" selected="false">Resuscitation following clinical death</option><option value="13" selected="false">Use of a ventilator</option><option value="85" selected="false">Admission to the intensive care unit</option><option value="23" selected="false">Surgical treatment</option><option value="15" selected="false">Artificial feeding and fluid replacement</option><option value="45" selected="false">Renal replacement therapy (dialysis)</option><option value="67" selected="false">Administration of medicines</option><option value="90" selected="false">Tests and analyses</option><option value="19" selected="false">Blood transfusion</option><option value="39" selected="false">Administration of blood components</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: pet-indication-second.unacceptable-treatment.list</li><li style="font-size: 10px">Enable When: todo</li><li style="font-size: 10px">Answers: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/elusailitavad-sekkumised">Elusäilitavad sekkumised</a></li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: pet-indication-second.other">Soovin veel lisada</span></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: pet-indication-second.other</li><li style="font-size: 10px">Max Length:: 1000</li></ul></div></div>
+<div style="width: 900px; border-top: 1px #eeeeee solid"><div style="display: inline-block; width: 500px"><p><b><span title="linkId: pet-indication-third">Kõigist ravisekkumistest keeldumine</span><span style="color: red" title="Mandatory">*</span></b></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: pet-indication-third</li><li style="font-size: 10px">Enable When: todo</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: pet-indication-third.unacceptable-treatment">Kui ma olen haigestunud, siis</span><span style="color: red" title="Mandatory">*</span><select size="1" name="pet-indication-third.unacceptable-treatment" aria-label="Kui ma olen haigestunud, siis"><option value="no-life-sustaining-or-health-improving-treatments" selected="false">I do not wish to receive any medical intervention aimed at treating my illness, improving my state of health or sustaining my life.</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: pet-indication-third.unacceptable-treatment</li><li style="font-size: 10px">Answers: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/koigist-ravisekkumistest-keeldumise-ulatus">Kõigist ravisekkumistest keeldumise ulatus</a></li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: pet-indication-third.other">Soovin veel lisada</span></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: pet-indication-third.other</li><li style="font-size: 10px">Max Length:: 1000</li></ul></div></div>
+<div style="width: 900px; border-top: 1px #eeeeee solid"><div style="display: inline-block; width: 500px"><p><span title="linkId: palliative-treatment">Soovin palliatiivravi</span><span style="color: red" title="Mandatory">*</span><select size="1" name="palliative-treatment" aria-label="Soovin palliatiivravi"><option value="refuse-specified-treatments" selected="false">I do not wish to receive such interventions</option><option value="palliative-fully" selected="false">In full</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: palliative-treatment</li><li style="font-size: 10px">Enable When: todo</li><li style="font-size: 10px">Answers: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/palliatiivravi-ulatus">Palliatiivravi ulatus</a></li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: palliative-treatment.treatments">Ei soovi selliseid sekkumisi</span><span style="color: red" title="Mandatory">*</span></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: palliative-treatment.treatments</li><li style="font-size: 10px">Max Length:: 1000</li><li style="font-size: 10px">Enable When: todo</li></ul></div></div>
+<div style="width: 900px; border-top: 1px #eeeeee solid"><div style="display: inline-block; width: 500px"><p><b><span title="linkId: other-preferences">Muud elulõpu juhised ja eelistused, mis ei ole tervishoiutöötajatele kohustuslikud</span></b></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: other-preferences</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: other-preferences.preferred-death-location">Minu eelistatud suremispaik on</span><select size="1" name="other-preferences.preferred-death-location" aria-label="Minu eelistatud suremispaik on"><option value="01" selected="false">Healthcare facility</option><option value="02" selected="false">Care facility</option><option value="04" selected="false">Home</option><option value="99" selected="false">Other</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: other-preferences.preferred-death-location</li><li style="font-size: 10px">Answers: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/eelistatud-suremispaik">Eelistatud suremispaik</a></li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p><span title="linkId: other-preferences.preferred-death-location.other">Täpsustus</span><span style="color: red" title="Mandatory">*</span></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: other-preferences.preferred-death-location.other</li><li style="font-size: 10px">Max Length:: 1000</li><li style="font-size: 10px">Enable When: todo</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: other-preferences.people-by-side-death">Ma soovin, et minu suremise juures viibivad järgmised inimesed</span></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: other-preferences.people-by-side-death</li><li style="font-size: 10px">Max Length:: 1000</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: other-preferences.religious-preferences">Minu religioossed või muud spirituaalsed eelistused</span></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: other-preferences.religious-preferences</li><li style="font-size: 10px">Max Length:: 1000</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: other-preferences.actions-after-death">Minu matmisviisi eelistus on</span><select size="1" name="other-preferences.actions-after-death" aria-label="Minu matmisviisi eelistus on"><option value="96" selected="false">Burial</option><option value="76" selected="false">I have no preference</option><option value="33" selected="false">Other</option><option value="34" selected="false">Cremation</option></select></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: other-preferences.actions-after-death</li><li style="font-size: 10px">Answers: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/eelistatud-matmisviis">Eelistatud matmisviis</a></li></ul></div></div>
+<div style="width: 880px; border-top: 1px #eeeeee solid; margin-left: 20px"><div style="display: inline-block; width: 480px"><p><span title="linkId: other-preferences.actions-after-death.other">Täpsustus</span><span style="color: red" title="Mandatory">*</span></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: other-preferences.actions-after-death.other</li><li style="font-size: 10px">Max Length:: 1000</li><li style="font-size: 10px">Enable When: todo</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: other-preferences.other-wishes">Muud olulised soovid</span></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: other-preferences.other-wishes</li><li style="font-size: 10px">Max Length:: 1000</li></ul></div></div>
+<div style="width: 900px; border-top: 1px #eeeeee solid"><div style="display: inline-block; width: 500px"><p><b><span title="linkId: confirmation">Kinnitan, et</span><span style="color: red" title="Mandatory">*</span></b></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: confirmation</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: confirmation.volition">Olen koostanud tahteavalduse vastavalt oma tahtele ja ilma välise surveta</span><span style="color: red" title="Mandatory">*</span> <input size="1" name="confirmation.volition" placeholder="Boolean" type="checkbox" aria-label="Olen koostanud tahteavalduse vastavalt oma tahtele ja ilma välise surveta"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: confirmation.volition</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: confirmation.understand-content">Mõistan selles tehtud otsuste sisu ja tähendust</span><span style="color: red" title="Mandatory">*</span> <input size="1" name="confirmation.understand-content" placeholder="Boolean" type="checkbox" aria-label="Mõistan selles tehtud otsuste sisu ja tähendust"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: confirmation.understand-content</li></ul></div></div>
+<div style="width: 890px; border-top: 1px #eeeeee solid; margin-left: 10px"><div style="display: inline-block; width: 490px"><p><span title="linkId: confirmation.modification">Olen teadlik tahteavalduse muutmise ja tühistamise võimalusest</span><span style="color: red" title="Mandatory">*</span> <input size="1" name="confirmation.modification" placeholder="Boolean" type="checkbox" aria-label="Olen teadlik tahteavalduse muutmise ja tühistamise võimalusest"/></p></div>
+<div style="border: 1px #ccccff solid; padding: 2px; display: inline-block; background-color: #fefce7; width: 380px"><ul><li style="font-size: 10px">linkId: confirmation.modification</li></ul></div></div></div></div>
+        </div>
+      </div>
+    </div>
+    <a name="tabs-logic"> </a>
+    <div id="tabs-logic">
+      <div id="tbl-logic">
+        <div id="tbl-logic-inner">
+          <div data-fhir="generated"><p class="res-header-id"></p>
+<div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: et</p><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-ahd-questionnaire.html">AHDQuestionnaire</a></p></div>
+<table border="1" fhir="generated-heirarchy" cellpadding="0" cellspacing="0" id="qlogic=Questionnaire-AHD-Example" class="xhtTableBorder1" data-fhir="generated-heirarchy"><tr fhir="generated-heirarchy" class="xhtRowBorder2" data-fhir="generated-heirarchy"><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/formats.html#table" title="The linkID for the item">LinkID</a></th><th scope="col" style="" class="hierarchy xhtCellBorder1"><a href="https://hl7.org/fhir/R5/formats.html#table" title="Additional information about the item">Description &amp; Constraints</a><span style="float: right"><a href="https://hl7.org/fhir/R5/formats.html#table" title="Legend for this format"><img src="https://hl7.org/fhir/R5/help16.png" alt="doco" style="background-color: inherit" data-fhir-table-init="true"/></a></span></th></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-a" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck0.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> pet-indication</td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/patsiendi-elulopu-tahteavalduse-rakendumine">Patsiendi elulõpu tahteavalduse rakendumine</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-b" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="group" class="hierarchy"/> pet-indication-first</td>
+<td style="" class="hierarchy xhtCellBorder1">Enable When: Not done yet</td></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-ba" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">pet-indication-first / </span>pet-indication-first.unacceptable-condition</td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/vastuvoetamatud-seisundid">Vastuvõetamatud seisundid</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-baa" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck100.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">pet-indication-first / pet-indication-first.unacceptable-condition / </span>pet-indication-first.unacceptable-condition.other</td>
+<td style="" class="hierarchy xhtCellBorder1">Max Length: 1000<br/>Enable When: Not done yet</td></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-bb" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: white; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">pet-indication-first / </span>pet-indication-first.other</td>
+<td style="" class="hierarchy xhtCellBorder1">Max Length: 1000</td></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-bc" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck01.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin_end-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">pet-indication-first / </span>pet-indication-first.unacceptable-treatment</td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/elu-sailitavast-sekkumisest-keeldumise-ulatus">Elu säilitavast sekkumisest keeldumise ulatus</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-bca" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck000.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">pet-indication-first / pet-indication-first.unacceptable-treatment / </span>pet-indication-first.unacceptable-treatment.list</td>
+<td style="" class="hierarchy xhtCellBorder1">Enable When: Not done yet<br/>Value Set: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/elusailitavad-sekkumised">Elusäilitavad sekkumised</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-c" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="group" class="hierarchy"/> pet-indication-second</td>
+<td style="" class="hierarchy xhtCellBorder1">Enable When: Not done yet</td></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-ca" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">pet-indication-second / </span>pet-indication-second.unacceptable-treatment</td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/elu-sailitavast-sekkumisest-keeldumise-ulatus">Elu säilitavast sekkumisest keeldumise ulatus</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-caa" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck100.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">pet-indication-second / pet-indication-second.unacceptable-treatment / </span>pet-indication-second.unacceptable-treatment.list</td>
+<td style="" class="hierarchy xhtCellBorder1">Enable When: Not done yet<br/>Value Set: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/elusailitavad-sekkumised">Elusäilitavad sekkumised</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-cb" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck00.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: white; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">pet-indication-second / </span>pet-indication-second.other</td>
+<td style="" class="hierarchy xhtCellBorder1">Max Length: 1000</td></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-d" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="group" class="hierarchy"/> pet-indication-third</td>
+<td style="" class="hierarchy xhtCellBorder1">Enable When: Not done yet</td></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-da" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">pet-indication-third / </span>pet-indication-third.unacceptable-treatment</td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/koigist-ravisekkumistest-keeldumise-ulatus">Kõigist ravisekkumistest keeldumise ulatus</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-db" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck00.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">pet-indication-third / </span>pet-indication-third.other</td>
+<td style="" class="hierarchy xhtCellBorder1">Max Length: 1000</td></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-e" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: white; background-color: inherit" title="coding" class="hierarchy"/> palliative-treatment</td>
+<td style="" class="hierarchy xhtCellBorder1">Enable When: Not done yet<br/>Value Set: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/palliatiivravi-ulatus">Palliatiivravi ulatus</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-ea" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck00.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">palliative-treatment / </span>palliative-treatment.treatments</td>
+<td style="" class="hierarchy xhtCellBorder1">Max Length: 1000<br/>Enable When: Not done yet</td></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-f" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: white; background-color: inherit" title="group" class="hierarchy"/> other-preferences</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-fa" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">other-preferences / </span>other-preferences.preferred-death-location</td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/eelistatud-suremispaik">Eelistatud suremispaik</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-faa" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck100.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: white; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">other-preferences / other-preferences.preferred-death-location / </span>other-preferences.preferred-death-location.other</td>
+<td style="" class="hierarchy xhtCellBorder1">Max Length: 1000<br/>Enable When: Not done yet</td></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-fb" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">other-preferences / </span>other-preferences.people-by-side-death</td>
+<td style="" class="hierarchy xhtCellBorder1">Max Length: 1000</td></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-fc" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: white; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">other-preferences / </span>other-preferences.religious-preferences</td>
+<td style="" class="hierarchy xhtCellBorder1">Max Length: 1000</td></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-fd" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-coding.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="coding" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">other-preferences / </span>other-preferences.actions-after-death</td>
+<td style="" class="hierarchy xhtCellBorder1">Value Set: <a href="https://akk.tehik.ee/classifier/fhir/ValueSet/eelistatud-matmisviis">Eelistatud matmisviis</a></td></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-fda" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck100.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: white; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">other-preferences / other-preferences.actions-after-death / </span>other-preferences.actions-after-death.other</td>
+<td style="" class="hierarchy xhtCellBorder1">Max Length: 1000<br/>Enable When: Not done yet</td></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-fe" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck00.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-text.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="text" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">other-preferences / </span>other-preferences.other-wishes</td>
+<td style="" class="hierarchy xhtCellBorder1">Max Length: 1000</td></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-g" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-group.png" alt="" style="background-color: white; background-color: inherit" title="group" class="hierarchy"/> confirmation</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-ga" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">confirmation / </span>confirmation.volition</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-gb" class="xhtRowBorder1 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: white; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">confirmation / </span>confirmation.understand-content</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" id="ql-Questionnaire-AHD-Example-gc" class="xhtRowBorder1 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck00.png)" class="hierarchy xhtCellBorder1 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon-q-boolean.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="boolean" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">confirmation / </span>confirmation.modification</td>
+<td style="" class="hierarchy xhtCellBorder1"></td></tr>
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="2" class="hierarchy"><br/><a href="https://hl7.org/fhir/R5/formats.html#table" title="Legend for this format"><img src="https://hl7.org/fhir/R5/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr></table></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+
+  <a name="test"> </a>
+  <h3>Test this Questionnaire</h3>
+  <div data-fhir="generated"><p>Try this questionnaire out:</p>
+<ul><li><a href="http://hl7.me/lhcformviewer/?lfv=latest&amp;s=default&amp;qCanonical=https://fhir.ee/qre/Questionnaire-AHD&amp;pID=ee.fhir.qre&amp;pVersion=1.0.0">NLM Forms Library</a></li></ul></div>
+
+  <a name="responses"> </a>
+  <h3>Responses for this Questionnaire</h3>
+  
+  
+  <p>There are currently no QuestionnaireResponse instances for this Questionnaire defined in this IG.</p>
+  
+
+  <!-- insert notes if present -->
+  
+
+
+
+  
+
+</div>
+
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/tabs.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://tehik.ee">TEHIK</a>.  
+          Package ee.fhir.qre#1.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R5/">FHIR 5.0.0</a>.
+          Generated 
+  <span title="2026-12-11 10:30:00 +0000">
+    2026-12-11
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

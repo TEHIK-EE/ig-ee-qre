@@ -1,0 +1,527 @@
+{
+  "date" : "Fri, 11 Dec, 2026 11:06:05 +0000",
+  "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
+  "files" : [{
+    "name" : "/fsh-generated/resources/ImplementationGuide-ee.fhir.qre.json",
+    "size" : 4706,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 44,
+      "length" : 7
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 45,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 45,
+      "length" : 33
+    },
+    {
+      "activity" : "validate",
+      "start" : 110,
+      "length" : 11486
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 214,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 214,
+      "length" : 39
+    },
+    {
+      "activity" : "generate2",
+      "start" : 217,
+      "length" : 46
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 238,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-sagedus-ajas.json",
+    "size" : 1094,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 39
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 45,
+      "length" : 6
+    },
+    {
+      "activity" : "validate",
+      "start" : 109,
+      "length" : 400
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 214,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 214,
+      "length" : 7
+    },
+    {
+      "activity" : "generate2",
+      "start" : 217,
+      "length" : 79
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Questionnaire-Questionnaire-AHD-Example.json",
+    "size" : 20674,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 20
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 45,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 45,
+      "length" : 6729
+    },
+    {
+      "activity" : "validate",
+      "start" : 122,
+      "length" : 8158
+    },
+    {
+      "activity" : "generate1",
+      "start" : 214,
+      "length" : 24
+    },
+    {
+      "activity" : "generate2",
+      "start" : 217,
+      "length" : 1823
+    },
+    {
+      "activity" : "generateExampleZip",
+      "start" : 238,
+      "length" : 1
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 238,
+      "length" : 2
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 244,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Questionnaire-Questionnaire-health-declaration-cda.json",
+    "size" : 136466,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 52
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 33
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 45,
+      "length" : 15
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 52,
+      "length" : 31485
+    },
+    {
+      "activity" : "validate",
+      "start" : 130,
+      "length" : 26718
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 214,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 215,
+      "length" : 147
+    },
+    {
+      "activity" : "generate2",
+      "start" : 219,
+      "length" : 4620
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 238,
+      "length" : 23
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 244,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Questionnaire-Questionnaire-health-declaration-with-text.json",
+    "size" : 269949,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 21
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 51
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 45,
+      "length" : 16
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 83,
+      "length" : 11624
+    },
+    {
+      "activity" : "validate",
+      "start" : 157,
+      "length" : 43107
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 214,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 215,
+      "length" : 276
+    },
+    {
+      "activity" : "generate2",
+      "start" : 223,
+      "length" : 1990
+    },
+    {
+      "activity" : "makeDependencies",
+      "start" : 229,
+      "length" : 1
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 238,
+      "length" : 22
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 244,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Questionnaire-Questionnaire-health-declaration.json",
+    "size" : 225980,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 19
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 36
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 45,
+      "length" : 8
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 95,
+      "length" : 13580
+    },
+    {
+      "activity" : "validate",
+      "start" : 200,
+      "length" : 14442
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 214,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 215,
+      "length" : 304
+    },
+    {
+      "activity" : "generate2",
+      "start" : 225,
+      "length" : 759
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 238,
+      "length" : 21
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 244,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ahd-questionnaire.json",
+    "size" : 5932,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 6
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 11
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 44,
+      "length" : 56
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 109,
+      "length" : 465
+    },
+    {
+      "activity" : "validate",
+      "start" : 110,
+      "length" : 393
+    },
+    {
+      "activity" : "generate1",
+      "start" : 215,
+      "length" : 84
+    },
+    {
+      "activity" : "generate2",
+      "start" : 226,
+      "length" : 1206
+    },
+    {
+      "activity" : "generate2",
+      "start" : 228,
+      "length" : 356
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 238,
+      "length" : 7
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 244,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ee-health-declaration-questionnaire.json",
+    "size" : 5659,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 6
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 10
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 44,
+      "length" : 40
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 109,
+      "length" : 29
+    },
+    {
+      "activity" : "validate",
+      "start" : 110,
+      "length" : 190
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 214,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 215,
+      "length" : 53
+    },
+    {
+      "activity" : "generate2",
+      "start" : 227,
+      "length" : 618
+    },
+    {
+      "activity" : "generate2",
+      "start" : 228,
+      "length" : 112
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 238,
+      "length" : 7
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-sagedus-ajas.json",
+    "size" : 449,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 44,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 44,
+      "length" : 4
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 109,
+      "length" : 27
+    },
+    {
+      "activity" : "validate",
+      "start" : 110,
+      "length" : 44
+    },
+    {
+      "activity" : "generate1",
+      "start" : 215,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 228,
+      "length" : 99
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/fsh-link-references.md",
+    "size" : 609
+  },
+  {
+    "name" : "/fsh-generated/includes/menu.xml",
+    "size" : 1362,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 228,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/search.xml",
+    "size" : 323,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 228,
+      "length" : 42
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/download.md",
+    "size" : 176,
+    "processes" : [{
+      "activity" : "checkConformanceResources2",
+      "start" : 214,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 228,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/api.md",
+    "size" : 6323,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 228,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/index.md",
+    "size" : 1028
+  },
+  {
+    "name" : "/temp/pages/_includes/artifacts.xml",
+    "size" : 216
+  },
+  {
+    "name" : "/temp/pages/_includes/fragment-artifacts-table.html",
+    "size" : 4240,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 228,
+      "length" : 1
+    }]
+  }]
+}

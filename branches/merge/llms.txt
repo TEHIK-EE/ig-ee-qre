@@ -1,0 +1,38 @@
+# ee.fhir.qre#1.0.0: Küsimustike teenus(en)
+
+## Pages
+
+* [Sissejuhatus](en/index.md)
+* [QRE FHIR API](en/api.md)
+* [Allalaadimised](en/download.md)
+* [Artifacts Summary](en/artifacts.md)
+* [Otsing](en/search.md)
+
+## Resources
+
+### CodeSystems
+
+* [Sagedus ajas](en/CodeSystem-sagedus-ajas.md)
+
+### ValueSets
+
+* [Sagedus ajas loend](en/ValueSet-sagedus-ajas.md)
+
+### Resource Profiles
+
+* [AHDQuestionnaire](en/StructureDefinition-ahd-questionnaire.md)
+* [EEHealthDeclarationQuestionnaire](en/StructureDefinition-ee-health-declaration-questionnaire.md)
+
+### ImplementationGuides
+
+* [Küsimustike teenus](en/ImplementationGuide-ee.fhir.qre.md)
+
+### Questionnaires
+
+* [Tervisedeklaratsioon](en/Questionnaire-Questionnaire-health-declaration.md)
+
+### Examples
+
+* [Patsiendi elulõpu tahteavaldus (Questionnaire)](en/Questionnaire-Questionnaire-AHD-Example.md)
+* [Tervisedeklaratsioon CDA-st (Questionnaire)](en/Questionnaire-Questionnaire-health-declaration-cda.md)
+* [Tervisedeklaratsioon (Questionnaire)](en/Questionnaire-Questionnaire-health-declaration-with-text.md)
