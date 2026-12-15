@@ -1,0 +1,561 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://fhir.ee/qre/Questionnaire/Questionnaire-AHD-Example> a fhir:Questionnaire ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "Questionnaire-AHD-Example"] ; # 
+  fhir:meta [
+     fhir:profile ( [
+       fhir:v "https://fhir.ee/qre/StructureDefinition/ahd-questionnaire"^^xsd:anyURI ;
+       fhir:link <https://fhir.ee/qre/StructureDefinition/ahd-questionnaire>
+     ] )
+  ] ; # 
+  fhir:language [ fhir:v "en"] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ]
+  ] ; # 
+  fhir:url [ fhir:v "https://fhir.ee/qre/Questionnaire-AHD"^^xsd:anyURI] ; # 
+  fhir:version [ fhir:v "1.1.0"] ; # 
+  fhir:name [ fhir:v "AHD"] ; # 
+  fhir:title [ fhir:v "Patsiendi elulõpu tahteavaldus"] ; # 
+  fhir:status [ fhir:v "active"] ; # 
+  fhir:subjectType ( [ fhir:v "Patient"] ) ; # 
+  fhir:date [ fhir:v "2026-12-07"^^xsd:date] ; # 
+  fhir:publisher [ fhir:v "TEHIK"] ; # 
+  fhir:contact ( [
+     fhir:name [ fhir:v "TEHIK" ] ;
+     fhir:telecom ( [
+       fhir:system [ fhir:v "url" ] ;
+       fhir:value [ fhir:v "https://tehik.ee" ]
+     ] [
+       fhir:system [ fhir:v "email" ] ;
+       fhir:value [ fhir:v "abi@tehik.ee" ]
+     ] )
+  ] ) ; # 
+  fhir:jurisdiction ( [
+     fhir:coding ( [
+       fhir:system [ fhir:v "urn:iso:std:iso:3166"^^xsd:anyURI ] ;
+       fhir:code [ fhir:v "EST" ] ;
+       fhir:display [ fhir:v "Estonia" ]
+     ] )
+  ] ) ; # 
+  fhir:approvalDate [ fhir:v "2026-12-07"^^xsd:date] ; # 
+  fhir:effectivePeriod [
+     fhir:start [ fhir:v "2026-12-07"^^xsd:date ]
+  ] ; # 
+  fhir:code ( [
+     fhir:system [ fhir:v "https://fhir.ee/CodeSystem/dokumendi-tyyp"^^xsd:anyURI ] ;
+     fhir:code [ fhir:v "18" ] ;
+     fhir:display [ fhir:v "tahteavaldused" ]
+  ] ) ; # 
+  fhir:item ( [
+     fhir:linkId [ fhir:v "pet-indication" ] ;
+     fhir:code ( [
+       fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+       fhir:code [ fhir:v "pet-indication" ] ;
+       fhir:display [ fhir:v "Soovin, et minu tahteavaldus rakenduks ühe järgmise valikuga" ]
+     ] ) ;
+     fhir:text [ fhir:v "Soovin, et minu tahteavaldus rakenduks ühe järgmise valikuga" ] ;
+     fhir:type [ fhir:v "coding" ] ;
+     fhir:required [ fhir:v true ] ;
+     fhir:repeats [ fhir:v false ] ;
+     fhir:readOnly [ fhir:v false ] ;
+     fhir:answerValueSet [
+       fhir:v "https://fhir.ee/ValueSet/patsiendi-elulopu-tahteavalduse-rakendumine"^^xsd:anyURI ;
+       fhir:link <https://fhir.ee/ValueSet/patsiendi-elulopu-tahteavalduse-rakendumine>
+     ]
+  ] [
+     fhir:linkId [ fhir:v "pet-indication-first" ] ;
+     fhir:code ( [
+       fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+       fhir:code [ fhir:v "pet-indication-first-choice" ] ;
+       fhir:display [ fhir:v "Elu säilitavast ravist keeldumine, kui selle tulemus on mulle vastuvõetamatu" ]
+     ] ) ;
+     fhir:text [ fhir:v "Elu säilitavast ravist keeldumine, kui selle tulemus on mulle vastuvõetamatu" ] ;
+     fhir:type [ fhir:v "group" ] ;
+     fhir:enableWhen ( [
+       fhir:question [ fhir:v "pet-indication" ] ;
+       fhir:operator [ fhir:v "=" ] ;
+       fhir:answer [
+         a fhir:Coding ;
+         fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "pet-indication-first-choice" ]
+       ]
+     ] ) ;
+     fhir:required [ fhir:v true ] ;
+     fhir:repeats [ fhir:v false ] ;
+     fhir:item ( [
+       fhir:linkId [ fhir:v "pet-indication-first.unacceptable-condition" ] ;
+       fhir:code ( [
+         fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "life-quality-is-unacceptable" ] ;
+         fhir:display [ fhir:v "Minu seisund muutub mulle vastuvõetamatuks, kui" ]
+       ] ) ;
+       fhir:text [ fhir:v "Minu seisund muutub mulle vastuvõetamatuks, kui" ] ;
+       fhir:type [ fhir:v "coding" ] ;
+       fhir:required [ fhir:v true ] ;
+       fhir:repeats [ fhir:v true ] ;
+       fhir:readOnly [ fhir:v false ] ;
+       fhir:answerValueSet [
+         fhir:v "https://fhir.ee/ValueSet/vastuvoetamatud-seisundid"^^xsd:anyURI ;
+         fhir:link <https://fhir.ee/ValueSet/vastuvoetamatud-seisundid>
+       ] ;
+       fhir:item ( [
+         fhir:extension ( [
+           fhir:url [ fhir:v "http://hl7.org/fhir/StructureDefinition/minLength"^^xsd:anyURI ] ;
+           fhir:value [
+             a fhir:integer ;
+             fhir:v 4
+           ]
+         ] ) ;
+         fhir:linkId [ fhir:v "pet-indication-first.unacceptable-condition.other" ] ;
+         fhir:code ( [
+           fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+           fhir:code [ fhir:v "other" ] ;
+           fhir:display [ fhir:v "Muu" ]
+         ] ) ;
+         fhir:text [ fhir:v "Muu" ] ;
+         fhir:type [ fhir:v "text" ] ;
+         fhir:enableWhen ( [
+           fhir:question [ fhir:v "pet-indication-first.unacceptable-condition" ] ;
+           fhir:operator [ fhir:v "=" ] ;
+           fhir:answer [
+             a fhir:Coding ;
+             fhir:system [ fhir:v "https://fhir.ee/CodeSystem/vastuvoetamatud-seisundid"^^xsd:anyURI ] ;
+             fhir:code [ fhir:v "34" ]
+           ]
+         ] ) ;
+         fhir:required [ fhir:v true ] ;
+         fhir:repeats [ fhir:v false ] ;
+         fhir:readOnly [ fhir:v false ] ;
+         fhir:maxLength [ fhir:v 1000 ]
+       ] )
+     ] [
+       fhir:linkId [ fhir:v "pet-indication-first.other" ] ;
+       fhir:code ( [
+         fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "wish-to-add" ] ;
+         fhir:display [ fhir:v "Soovin veel lisada" ]
+       ] ) ;
+       fhir:text [ fhir:v "Soovin veel lisada" ] ;
+       fhir:type [ fhir:v "text" ] ;
+       fhir:required [ fhir:v false ] ;
+       fhir:repeats [ fhir:v false ] ;
+       fhir:readOnly [ fhir:v false ] ;
+       fhir:maxLength [ fhir:v 1000 ]
+     ] [
+       fhir:linkId [ fhir:v "pet-indication-first.unacceptable-treatment" ] ;
+       fhir:code ( [
+         fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "pet-indication-first-choice-condition" ] ;
+         fhir:display [ fhir:v "Kui mulle vastuvõetava seisundi saavutamine minu elu säilitamisega ei ole võimalik, siis" ]
+       ] ) ;
+       fhir:text [ fhir:v "Kui mulle vastuvõetava seisundi saavutamine minu elu säilitamisega ei ole võimalik, siis" ] ;
+       fhir:type [ fhir:v "coding" ] ;
+       fhir:required [ fhir:v true ] ;
+       fhir:repeats [ fhir:v false ] ;
+       fhir:readOnly [ fhir:v false ] ;
+       fhir:answerValueSet [
+         fhir:v "https://fhir.ee/ValueSet/elu-sailitavast-sekkumisest-keeldumise-ulatus"^^xsd:anyURI ;
+         fhir:link <https://fhir.ee/ValueSet/elu-sailitavast-sekkumisest-keeldumise-ulatus>
+       ] ;
+       fhir:item ( [
+         fhir:linkId [ fhir:v "pet-indication-first.unacceptable-treatment.list" ] ;
+         fhir:code ( [
+           fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+           fhir:code [ fhir:v "these-life-sustaining-treatments" ] ;
+           fhir:display [ fhir:v "Ei soovi ma järgmisi elu säilitavaid sekkumisi" ]
+         ] ) ;
+         fhir:text [ fhir:v "Ei soovi ma järgmisi elu säilitavaid sekkumisi" ] ;
+         fhir:type [ fhir:v "coding" ] ;
+         fhir:enableWhen ( [
+           fhir:question [ fhir:v "pet-indication-first.unacceptable-treatment" ] ;
+           fhir:operator [ fhir:v "=" ] ;
+           fhir:answer [
+             a fhir:Coding ;
+             fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+             fhir:code [ fhir:v "these-life-sustaining-treatments" ]
+           ]
+         ] ) ;
+         fhir:required [ fhir:v true ] ;
+         fhir:repeats [ fhir:v true ] ;
+         fhir:readOnly [ fhir:v false ] ;
+         fhir:answerValueSet [
+           fhir:v "https://fhir.ee/ValueSet/elusailitavad-sekkumised"^^xsd:anyURI ;
+           fhir:link <https://fhir.ee/ValueSet/elusailitavad-sekkumised>
+         ]
+       ] )
+     ] )
+  ] [
+     fhir:linkId [ fhir:v "pet-indication-second" ] ;
+     fhir:code ( [
+       fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+       fhir:code [ fhir:v "pet-indication-second-choice" ] ;
+       fhir:display [ fhir:v "Elu säilitavast ravist keeldumine sõltumata ravitulemusest" ]
+     ] ) ;
+     fhir:text [ fhir:v "Elu säilitavast ravist keeldumine sõltumata ravitulemusest" ] ;
+     fhir:type [ fhir:v "group" ] ;
+     fhir:enableWhen ( [
+       fhir:question [ fhir:v "pet-indication" ] ;
+       fhir:operator [ fhir:v "=" ] ;
+       fhir:answer [
+         a fhir:Coding ;
+         fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "pet-indication-second-choice" ]
+       ]
+     ] ) ;
+     fhir:required [ fhir:v true ] ;
+     fhir:repeats [ fhir:v false ] ;
+     fhir:item ( [
+       fhir:linkId [ fhir:v "pet-indication-second.unacceptable-treatment" ] ;
+       fhir:code ( [
+         fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "pet-indication-second-choice-condition" ] ;
+         fhir:display [ fhir:v "Kui minu terviseseisund halveneb nii, et ellu jäämine ilma elu säilitava ravita ei ole võimalik, siis" ]
+       ] ) ;
+       fhir:text [ fhir:v "Kui minu terviseseisund halveneb nii, et ellu jäämine ilma elu säilitava ravita ei ole võimalik, siis" ] ;
+       fhir:type [ fhir:v "coding" ] ;
+       fhir:required [ fhir:v true ] ;
+       fhir:repeats [ fhir:v false ] ;
+       fhir:readOnly [ fhir:v false ] ;
+       fhir:answerValueSet [
+         fhir:v "https://fhir.ee/ValueSet/elu-sailitavast-sekkumisest-keeldumise-ulatus"^^xsd:anyURI ;
+         fhir:link <https://fhir.ee/ValueSet/elu-sailitavast-sekkumisest-keeldumise-ulatus>
+       ] ;
+       fhir:item ( [
+         fhir:linkId [ fhir:v "pet-indication-second.unacceptable-treatment.list" ] ;
+         fhir:code ( [
+           fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+           fhir:code [ fhir:v "these-life-sustaining-treatments" ] ;
+           fhir:display [ fhir:v "Ei soovi ma järgmisi elu säilitavaid sekkumisi" ]
+         ] ) ;
+         fhir:text [ fhir:v "Ei soovi ma järgmisi elu säilitavaid sekkumisi" ] ;
+         fhir:type [ fhir:v "coding" ] ;
+         fhir:enableWhen ( [
+           fhir:question [ fhir:v "pet-indication-second.unacceptable-treatment" ] ;
+           fhir:operator [ fhir:v "=" ] ;
+           fhir:answer [
+             a fhir:Coding ;
+             fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+             fhir:code [ fhir:v "these-life-sustaining-treatments" ]
+           ]
+         ] ) ;
+         fhir:required [ fhir:v true ] ;
+         fhir:repeats [ fhir:v true ] ;
+         fhir:readOnly [ fhir:v false ] ;
+         fhir:answerValueSet [
+           fhir:v "https://fhir.ee/ValueSet/elusailitavad-sekkumised"^^xsd:anyURI ;
+           fhir:link <https://fhir.ee/ValueSet/elusailitavad-sekkumised>
+         ]
+       ] )
+     ] [
+       fhir:linkId [ fhir:v "pet-indication-second.other" ] ;
+       fhir:code ( [
+         fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "wish-to-add" ] ;
+         fhir:display [ fhir:v "Soovin veel lisada" ]
+       ] ) ;
+       fhir:text [ fhir:v "Soovin veel lisada" ] ;
+       fhir:type [ fhir:v "text" ] ;
+       fhir:required [ fhir:v false ] ;
+       fhir:repeats [ fhir:v false ] ;
+       fhir:readOnly [ fhir:v false ] ;
+       fhir:maxLength [ fhir:v 1000 ]
+     ] )
+  ] [
+     fhir:linkId [ fhir:v "pet-indication-third" ] ;
+     fhir:code ( [
+       fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+       fhir:code [ fhir:v "pet-indication-third-choice" ] ;
+       fhir:display [ fhir:v "Kõigist ravisekkumistest keeldumine" ]
+     ] ) ;
+     fhir:text [ fhir:v "Kõigist ravisekkumistest keeldumine" ] ;
+     fhir:type [ fhir:v "group" ] ;
+     fhir:enableWhen ( [
+       fhir:question [ fhir:v "pet-indication" ] ;
+       fhir:operator [ fhir:v "=" ] ;
+       fhir:answer [
+         a fhir:Coding ;
+         fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "pet-indication-third-choice" ]
+       ]
+     ] ) ;
+     fhir:required [ fhir:v true ] ;
+     fhir:repeats [ fhir:v false ] ;
+     fhir:item ( [
+       fhir:linkId [ fhir:v "pet-indication-third.unacceptable-treatment" ] ;
+       fhir:code ( [
+         fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "pet-indication-third-choice-condition" ] ;
+         fhir:display [ fhir:v "Kui ma olen haigestunud, siis" ]
+       ] ) ;
+       fhir:text [ fhir:v "Kui ma olen haigestunud, siis" ] ;
+       fhir:type [ fhir:v "coding" ] ;
+       fhir:required [ fhir:v true ] ;
+       fhir:repeats [ fhir:v false ] ;
+       fhir:readOnly [ fhir:v false ] ;
+       fhir:answerValueSet [
+         fhir:v "https://fhir.ee/ValueSet/koigist-ravisekkumistest-keeldumise-ulatus"^^xsd:anyURI ;
+         fhir:link <https://fhir.ee/ValueSet/koigist-ravisekkumistest-keeldumise-ulatus>
+       ]
+     ] [
+       fhir:linkId [ fhir:v "pet-indication-third.other" ] ;
+       fhir:code ( [
+         fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "wish-to-add" ] ;
+         fhir:display [ fhir:v "Soovin veel lisada" ]
+       ] ) ;
+       fhir:text [ fhir:v "Soovin veel lisada" ] ;
+       fhir:type [ fhir:v "text" ] ;
+       fhir:required [ fhir:v false ] ;
+       fhir:repeats [ fhir:v false ] ;
+       fhir:readOnly [ fhir:v false ] ;
+       fhir:maxLength [ fhir:v 1000 ]
+     ] )
+  ] [
+     fhir:linkId [ fhir:v "palliative-treatment" ] ;
+     fhir:code ( [
+       fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+       fhir:code [ fhir:v "accept-palliative-care" ] ;
+       fhir:display [ fhir:v "Soovin palliatiivravi" ]
+     ] ) ;
+     fhir:text [ fhir:v "Soovin palliatiivravi" ] ;
+     fhir:type [ fhir:v "coding" ] ;
+     fhir:enableWhen ( [
+       fhir:question [ fhir:v "pet-indication" ] ;
+       fhir:operator [ fhir:v "exists" ] ;
+       fhir:answer [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] ) ;
+     fhir:required [ fhir:v true ] ;
+     fhir:repeats [ fhir:v false ] ;
+     fhir:readOnly [ fhir:v false ] ;
+     fhir:answerValueSet [
+       fhir:v "https://fhir.ee/ValueSet/palliatiivravi-ulatus"^^xsd:anyURI ;
+       fhir:link <https://fhir.ee/ValueSet/palliatiivravi-ulatus>
+     ] ;
+     fhir:item ( [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/StructureDefinition/minLength"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:integer ;
+           fhir:v 4
+         ]
+       ] ) ;
+       fhir:linkId [ fhir:v "palliative-treatment.treatments" ] ;
+       fhir:code ( [
+         fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "refuse-specified-treatments" ] ;
+         fhir:display [ fhir:v "Ei soovi selliseid sekkumisi" ]
+       ] ) ;
+       fhir:text [ fhir:v "Ei soovi selliseid sekkumisi" ] ;
+       fhir:type [ fhir:v "text" ] ;
+       fhir:enableWhen ( [
+         fhir:question [ fhir:v "palliative-treatment" ] ;
+         fhir:operator [ fhir:v "=" ] ;
+         fhir:answer [
+           a fhir:Coding ;
+           fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+           fhir:code [ fhir:v "refuse-specified-treatments" ]
+         ]
+       ] ) ;
+       fhir:enableBehavior [ fhir:v "any" ] ;
+       fhir:required [ fhir:v true ] ;
+       fhir:repeats [ fhir:v false ] ;
+       fhir:readOnly [ fhir:v false ] ;
+       fhir:maxLength [ fhir:v 1000 ]
+     ] )
+  ] [
+     fhir:linkId [ fhir:v "other-preferences" ] ;
+     fhir:code ( [
+       fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+       fhir:code [ fhir:v "other-preferences" ] ;
+       fhir:display [ fhir:v "Muud elulõpu juhised ja eelistused, mis ei ole tervishoiutöötajatele kohustuslikud" ]
+     ] ) ;
+     fhir:text [ fhir:v "Muud elulõpu juhised ja eelistused, mis ei ole tervishoiutöötajatele kohustuslikud" ] ;
+     fhir:type [ fhir:v "group" ] ;
+     fhir:required [ fhir:v false ] ;
+     fhir:repeats [ fhir:v false ] ;
+     fhir:item ( [
+       fhir:linkId [ fhir:v "other-preferences.preferred-death-location" ] ;
+       fhir:code ( [
+         fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "death-location-wish" ] ;
+         fhir:display [ fhir:v "Minu eelistatud suremispaik on" ]
+       ] ) ;
+       fhir:text [ fhir:v "Minu eelistatud suremispaik on" ] ;
+       fhir:type [ fhir:v "coding" ] ;
+       fhir:required [ fhir:v false ] ;
+       fhir:repeats [ fhir:v false ] ;
+       fhir:readOnly [ fhir:v false ] ;
+       fhir:answerValueSet [
+         fhir:v "https://fhir.ee/ValueSet/eelistatud-suremispaik"^^xsd:anyURI ;
+         fhir:link <https://fhir.ee/ValueSet/eelistatud-suremispaik>
+       ] ;
+       fhir:item ( [
+         fhir:extension ( [
+           fhir:url [ fhir:v "http://hl7.org/fhir/StructureDefinition/minLength"^^xsd:anyURI ] ;
+           fhir:value [
+             a fhir:integer ;
+             fhir:v 4
+           ]
+         ] ) ;
+         fhir:linkId [ fhir:v "other-preferences.preferred-death-location.other" ] ;
+         fhir:code ( [
+           fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+           fhir:code [ fhir:v "specify" ] ;
+           fhir:display [ fhir:v "Täpsustus" ]
+         ] ) ;
+         fhir:text [ fhir:v "Täpsustus" ] ;
+         fhir:type [ fhir:v "text" ] ;
+         fhir:enableWhen ( [
+           fhir:question [ fhir:v "other-preferences.preferred-death-location" ] ;
+           fhir:operator [ fhir:v "=" ] ;
+           fhir:answer [
+             a fhir:Coding ;
+             fhir:system [ fhir:v "https://fhir.ee/CodeSystem/suremispaik"^^xsd:anyURI ] ;
+             fhir:code [ fhir:v "99" ]
+           ]
+         ] ) ;
+         fhir:enableBehavior [ fhir:v "any" ] ;
+         fhir:required [ fhir:v true ] ;
+         fhir:repeats [ fhir:v false ] ;
+         fhir:readOnly [ fhir:v false ] ;
+         fhir:maxLength [ fhir:v 1000 ]
+       ] )
+     ] [
+       fhir:linkId [ fhir:v "other-preferences.people-by-side-death" ] ;
+       fhir:code ( [
+         fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "people-beside-death-bed" ] ;
+         fhir:display [ fhir:v "Ma soovin, et minu suremise juures viibivad järgmised inimesed" ]
+       ] ) ;
+       fhir:text [ fhir:v "Ma soovin, et minu suremise juures viibivad järgmised inimesed" ] ;
+       fhir:type [ fhir:v "text" ] ;
+       fhir:required [ fhir:v false ] ;
+       fhir:repeats [ fhir:v false ] ;
+       fhir:readOnly [ fhir:v false ] ;
+       fhir:maxLength [ fhir:v 1000 ]
+     ] [
+       fhir:linkId [ fhir:v "other-preferences.religious-preferences" ] ;
+       fhir:code ( [
+         fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "religious-preferences" ] ;
+         fhir:display [ fhir:v "Minu religioossed või muud spirituaalsed eelistused" ]
+       ] ) ;
+       fhir:text [ fhir:v "Minu religioossed või muud spirituaalsed eelistused" ] ;
+       fhir:type [ fhir:v "text" ] ;
+       fhir:required [ fhir:v false ] ;
+       fhir:repeats [ fhir:v false ] ;
+       fhir:readOnly [ fhir:v false ] ;
+       fhir:maxLength [ fhir:v 1000 ]
+     ] [
+       fhir:linkId [ fhir:v "other-preferences.actions-after-death" ] ;
+       fhir:code ( [
+         fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "burial-wish" ] ;
+         fhir:display [ fhir:v "Minu matmisviisi eelistus on" ]
+       ] ) ;
+       fhir:text [ fhir:v "Minu matmisviisi eelistus on" ] ;
+       fhir:type [ fhir:v "coding" ] ;
+       fhir:required [ fhir:v false ] ;
+       fhir:readOnly [ fhir:v false ] ;
+       fhir:answerValueSet [
+         fhir:v "https://fhir.ee/ValueSet/eelistatud-matmisviis"^^xsd:anyURI ;
+         fhir:link <https://fhir.ee/ValueSet/eelistatud-matmisviis>
+       ] ;
+       fhir:item ( [
+         fhir:extension ( [
+           fhir:url [ fhir:v "http://hl7.org/fhir/StructureDefinition/minLength"^^xsd:anyURI ] ;
+           fhir:value [
+             a fhir:integer ;
+             fhir:v 4
+           ]
+         ] ) ;
+         fhir:linkId [ fhir:v "other-preferences.actions-after-death.other" ] ;
+         fhir:code ( [
+           fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+           fhir:code [ fhir:v "specify" ] ;
+           fhir:display [ fhir:v "Täpsustus" ]
+         ] ) ;
+         fhir:text [ fhir:v "Täpsustus" ] ;
+         fhir:type [ fhir:v "text" ] ;
+         fhir:enableWhen ( [
+           fhir:question [ fhir:v "other-preferences.actions-after-death" ] ;
+           fhir:operator [ fhir:v "=" ] ;
+           fhir:answer [
+             a fhir:Coding ;
+             fhir:system [ fhir:v "https://fhir.ee/CodeSystem/eelistatud-matmisviis"^^xsd:anyURI ] ;
+             fhir:code [ fhir:v "33" ]
+           ]
+         ] ) ;
+         fhir:required [ fhir:v true ] ;
+         fhir:repeats [ fhir:v false ] ;
+         fhir:readOnly [ fhir:v false ] ;
+         fhir:maxLength [ fhir:v 1000 ]
+       ] )
+     ] [
+       fhir:linkId [ fhir:v "other-preferences.other-wishes" ] ;
+       fhir:code ( [
+         fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "other-wishes" ] ;
+         fhir:display [ fhir:v "Muud olulised soovid" ]
+       ] ) ;
+       fhir:text [ fhir:v "Muud olulised soovid" ] ;
+       fhir:type [ fhir:v "text" ] ;
+       fhir:required [ fhir:v false ] ;
+       fhir:readOnly [ fhir:v false ] ;
+       fhir:maxLength [ fhir:v 1000 ]
+     ] )
+  ] [
+     fhir:linkId [ fhir:v "confirmation" ] ;
+     fhir:code ( [
+       fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+       fhir:code [ fhir:v "confirmation" ] ;
+       fhir:display [ fhir:v "Kinnitan, et" ]
+     ] ) ;
+     fhir:text [ fhir:v "Kinnitan, et" ] ;
+     fhir:type [ fhir:v "group" ] ;
+     fhir:required [ fhir:v true ] ;
+     fhir:item ( [
+       fhir:linkId [ fhir:v "confirmation.volition" ] ;
+       fhir:code ( [
+         fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "confirmation-volition" ] ;
+         fhir:display [ fhir:v "Olen koostanud tahteavalduse vastavalt oma tahtele ja ilma välise surveta" ]
+       ] ) ;
+       fhir:text [ fhir:v "Olen koostanud tahteavalduse vastavalt oma tahtele ja ilma välise surveta" ] ;
+       fhir:type [ fhir:v "boolean" ] ;
+       fhir:required [ fhir:v true ]
+     ] [
+       fhir:linkId [ fhir:v "confirmation.understand-content" ] ;
+       fhir:code ( [
+         fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "confirmation-understand-content" ] ;
+         fhir:display [ fhir:v "Mõistan selles tehtud otsuste sisu ja tähendust" ]
+       ] ) ;
+       fhir:text [ fhir:v "Mõistan selles tehtud otsuste sisu ja tähendust" ] ;
+       fhir:type [ fhir:v "boolean" ] ;
+       fhir:required [ fhir:v true ]
+     ] [
+       fhir:linkId [ fhir:v "confirmation.modification" ] ;
+       fhir:code ( [
+         fhir:system [ fhir:v "https://fhir.ee/CodeSystem/patsiendi-elulopu-tahteavalduse-kysimustik"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "confirmation-modification" ] ;
+         fhir:display [ fhir:v "Olen teadlik tahteavalduse muutmise ja tühistamise võimalusest" ]
+       ] ) ;
+       fhir:text [ fhir:v "Olen teadlik tahteavalduse muutmise ja tühistamise võimalusest" ] ;
+       fhir:type [ fhir:v "boolean" ] ;
+       fhir:required [ fhir:v true ]
+     ] )
+  ] ) . # 
+
+# -------------------------------------------------------------------------------------
+
